@@ -39,17 +39,20 @@ def log_returns(series):
             out.append([series[i][0], math.log(series[i][1] / series[i - 1][1])])
     return out
 
-def factors_for_window(seg, mrets_by_date, rf):
-    """Factor numbers for one window. Returns None if too little data."""
-    frets = log_returns(seg)
-    if len(frets) < 60:
+def factors_for_window(seg, index_level, rf):
+    """Factor numbers for one window. Returns None if too little data.
+
+    seg: [[date, nav], ...] oldest first. index_level: {date: index close}.
+    Only days that BOTH the fund and the index have are used, so every fund
+    return is compared with the index return over exactly the same days. (One
+    missing index day must never shift the two lists against each other: that
+    pushes beta to ~0 and makes alpha and the information ratio meaningless.)
+    """
+    both = [p for p in seg if p[1] > 0 and index_level.get(p[0], 0) > 0]
+    if len(both) < max(61, int(0.6 * len(seg))):
         return None
-    fr = [v for d, v in frets]
-    md = [d for d, _ in frets]
-    mr = [mrets_by_date[d] for d in md if d in mrets_by_date]
-    if len(mr) < max(40, int(0.6 * len(fr))):
-        return None
-    fr = fr[:len(mr)]
+    fr = [v for _, v in log_returns(both)]
+    mr = [v for _, v in log_returns([[d, index_level[d]] for d, _ in both])]
     ret = mean(fr) * 250
     vol = stdev(fr) * math.sqrt(250)
     beta = slope(fr, mr)
@@ -76,24 +79,28 @@ def main():
     nifty = json.load(open(os.path.join(ROOT, "data", "nifty.json")))["index"]
     rf = cfg["risk_free_rate"]
     windows = cfg["windows_years"]
-    mrets = {d: v for d, v in log_returns(nifty)}
+    index_level = dict(nifty)
 
     # optional expense-ratio source
     er_path = os.path.join(ROOT, "data", "expense.json")
     expense = json.load(open(er_path)) if os.path.exists(er_path) else {}
 
-    out = {"asOf": nifty[-1][0], "rf": rf, "windows": windows, "funds": {}, "missing": []}
+    last_dates = []  # latest day each fund shares with the index
+    out = {"asOf": None, "rf": rf, "windows": windows, "funds": {}, "missing": []}
     for f in funds["funds"]:
         p = os.path.join(NAV_DIR, f["code"] + ".json")
         if not os.path.exists(p):
             out["missing"].append(f["code"])
             continue
         hist = json.load(open(p))["nav"]
+        shared = [pt[0] for pt in hist[-10:] if pt[0] in index_level]
+        if shared:
+            last_dates.append(shared[-1])
         per = {}
         for w in windows:
             y0 = str(int(nifty[-1][0][:4]) - w)
             seg = [pt for pt in hist if pt[0] >= f"{y0}-01-01"]
-            s = factors_for_window(seg, mrets, rf)
+            s = factors_for_window(seg, index_level, rf)
             if s:
                 per[str(w) + "y"] = s
         per["ageYrs"] = round(len(hist) / 250.0, 2) if hist else 0
@@ -103,6 +110,9 @@ def main():
         per["category"] = f["category"]
         out["funds"][f["code"]] = per
 
+    # "As of" is the day most funds are priced to. The index alone can be a day
+    # ahead: the job runs while the market is open, before that day's NAVs exist.
+    out["asOf"] = max(set(last_dates), key=lambda d: (last_dates.count(d), d))
     json.dump(out, open(os.path.join(ROOT, "data", "agg.json"), "w"), indent=1)
     import datetime
     json.dump({"ok": True, "lastFetch": out["asOf"], "funds": len(out["funds"]),
