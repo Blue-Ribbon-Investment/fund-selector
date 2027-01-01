@@ -5,14 +5,18 @@ on:
     - cron: "0 0 * * 1-5"
   workflow_dispatch: {}
 
+# The job's own built-in token is allowed to save data and republish the site,
+# so there is no personal token to create, renew or lose.
+permissions:
+  contents: write
+  pages: write
+
 jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-        with:
-          token: ${{ secrets.PUSH_TOKEN }}
 
       - uses: actions/setup-python@v5
         with:
@@ -30,7 +34,9 @@ jobs:
         run: python scripts/fetch_expense.py || echo "expense fetch failed - column will show n/a"
 
       - name: Recompute stats + status
-        run: python scripts/recompute.py
+        run: |
+          python scripts/test_recompute.py
+          python scripts/recompute.py
 
       - name: Record failure status if anything broke
         if: ${{ failure() }}
@@ -57,4 +63,10 @@ jobs:
           git status --porcelain data/ | grep -q . || { echo "no data changes"; exit 0; }
           git commit -m "daily data refresh"
           git push
-        # GitHub Pages auto-redeploys from the default branch.
+
+      # GitHub does not rebuild the site for pushes made with the built-in token.
+      - name: Republish the site
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds"
