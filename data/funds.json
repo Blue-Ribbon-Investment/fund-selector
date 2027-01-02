@@ -1,6 +1,6 @@
 {
  "source": "amfi-navall",
- "count": 399,
+ "count": 550,
  "rf": 0.058416,
  "default_weights": {
   "er": 0,
@@ -78,8 +78,8 @@
    "amc": "360 ONE Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 13.9738,
-   "date": "31-Dec-2026",
+   "nav": 13.9581,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -88,8 +88,8 @@
    "amc": "",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 10.014,
-   "date": "31-Dec-2026",
+   "nav": 10.012,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -98,8 +98,8 @@
    "amc": "Aditya Birla Sun Life Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 1799.66,
-   "date": "31-Dec-2026",
+   "nav": 1799.69,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -108,8 +108,8 @@
    "amc": "Aditya Birla Sun Life Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 133.79,
-   "date": "31-Dec-2026",
+   "nav": 133.75,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -118,8 +118,8 @@
    "amc": "Aditya Birla Sun Life Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 80.1698,
-   "date": "31-Dec-2026",
+   "nav": 80.1539,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -128,8 +128,8 @@
    "amc": "Axis Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 24.1,
-   "date": "31-Dec-2026",
+   "nav": 24.05,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -138,8 +138,8 @@
    "amc": "Axis Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 25.26,
-   "date": "31-Dec-2026",
+   "nav": 25.22,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -148,8 +148,8 @@
    "amc": "Axis Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 36.6949,
-   "date": "31-Dec-2026",
+   "nav": 36.6562,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -158,8 +158,8 @@
    "amc": "Axis Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 27.73,
-   "date": "31-Dec-2026",
+   "nav": 27.7,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -168,8 +168,8 @@
    "amc": "Bandhan Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 30.553,
-   "date": "31-Dec-2026",
+   "nav": 30.527,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -178,8 +178,8 @@
    "amc": "Bandhan Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 38.2565,
-   "date": "31-Dec-2026",
+   "nav": 38.2605,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -188,8 +188,8 @@
    "amc": "Bank of India Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 46.93,
-   "date": "31-Dec-2026",
+   "nav": 46.76,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -198,8 +198,8 @@
    "amc": "Bank of India Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 28.8163,
-   "date": "31-Dec-2026",
+   "nav": 28.7892,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -208,8 +208,8 @@
    "amc": "Bank of India Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 38.7487,
-   "date": "31-Dec-2026",
+   "nav": 38.7122,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -218,8 +218,8 @@
    "amc": "Baroda BNP Paribas Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 33.7139,
-   "date": "31-Dec-2026",
+   "nav": 33.6797,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -228,8 +228,8 @@
    "amc": "Baroda BNP Paribas Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 58.3855,
-   "date": "31-Dec-2026",
+   "nav": 58.392,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -238,8 +238,8 @@
    "amc": "Bajaj Finserv Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 12.932,
-   "date": "31-Dec-2026",
+   "nav": 12.923,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -248,8 +248,8 @@
    "amc": "Bandhan Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 33.899,
-   "date": "31-Dec-2026",
+   "nav": 33.892,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -258,8 +258,8 @@
    "amc": "Baroda BNP Paribas Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 29.3683,
-   "date": "31-Dec-2026",
+   "nav": 29.3748,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -268,8 +268,8 @@
    "amc": "Baroda BNP Paribas Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 10.0402,
-   "date": "31-Dec-2026",
+   "nav": 10.0421,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -278,8 +278,8 @@
    "amc": "Baroda BNP Paribas Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 19.1853,
-   "date": "31-Dec-2026",
+   "nav": 19.1565,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -288,8 +288,8 @@
    "amc": "Canara Robeco Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 437.22,
-   "date": "31-Dec-2026",
+   "nav": 436.72,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -298,8 +298,8 @@
    "amc": "Canara Robeco Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 10.97,
-   "date": "31-Dec-2026",
+   "nav": 10.96,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -308,8 +308,8 @@
    "amc": "Canara Robeco Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 117.916,
-   "date": "31-Dec-2026",
+   "nav": 117.8021,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -318,8 +318,8 @@
    "amc": "DSP Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 415.858,
-   "date": "31-Dec-2026",
+   "nav": 414.93,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -328,8 +328,8 @@
    "amc": "DSP Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 70.5958,
-   "date": "31-Dec-2026",
+   "nav": 70.5127,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -338,8 +338,8 @@
    "amc": "DSP Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 34.924,
-   "date": "31-Dec-2026",
+   "nav": 34.858,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -348,8 +348,8 @@
    "amc": "Edelweiss Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 79.24,
-   "date": "31-Dec-2026",
+   "nav": 79.25,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -358,8 +358,8 @@
    "amc": "Edelweiss Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 64.08,
-   "date": "31-Dec-2026",
+   "nav": 64.07,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -368,8 +368,8 @@
    "amc": "Franklin Templeton Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 315.2532,
-   "date": "31-Dec-2026",
+   "nav": 315.4157,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -378,8 +378,8 @@
    "amc": "Franklin Templeton Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 15.7821,
-   "date": "31-Dec-2026",
+   "nav": 15.7862,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -388,8 +388,8 @@
    "amc": "Franklin Templeton Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 104.7393,
-   "date": "31-Dec-2026",
+   "nav": 104.7353,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -398,8 +398,8 @@
    "amc": "Groww Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 24.1112,
-   "date": "31-Dec-2026",
+   "nav": 24.0909,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -408,8 +408,8 @@
    "amc": "HDFC Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 128.689,
-   "date": "31-Dec-2026",
+   "nav": 128.595,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -418,8 +418,8 @@
    "amc": "HDFC Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 582.629,
-   "date": "31-Dec-2026",
+   "nav": 582.274,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -428,8 +428,8 @@
    "amc": "HDFC Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 90.8251,
-   "date": "31-Dec-2026",
+   "nav": 90.7399,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -438,8 +438,8 @@
    "amc": "HSBC Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 70.6679,
-   "date": "31-Dec-2026",
+   "nav": 70.625,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -448,8 +448,8 @@
    "amc": "HSBC Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 53.1052,
-   "date": "31-Dec-2026",
+   "nav": 53.1156,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -458,8 +458,8 @@
    "amc": "HSBC Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 72.3188,
-   "date": "31-Dec-2026",
+   "nav": 72.2935,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -468,8 +468,8 @@
    "amc": "HSBC Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 42.7623,
-   "date": "31-Dec-2026",
+   "nav": 42.6887,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -478,8 +478,8 @@
    "amc": "Helios Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 12.84,
-   "date": "31-Dec-2026",
+   "nav": 12.82,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -488,8 +488,8 @@
    "amc": "ICICI Prudential Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 460.91,
-   "date": "31-Dec-2026",
+   "nav": 460.58,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -498,8 +498,8 @@
    "amc": "ICICI Prudential Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 91.17,
-   "date": "31-Dec-2026",
+   "nav": 91.18,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -509,7 +509,7 @@
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
    "nav": 10.06,
-   "date": "31-Dec-2026",
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -518,8 +518,8 @@
    "amc": "ICICI Prudential Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 89.1876,
-   "date": "31-Dec-2026",
+   "nav": 89.1895,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -528,8 +528,8 @@
    "amc": "ITI Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 16.7412,
-   "date": "31-Dec-2026",
+   "nav": 16.766,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -538,8 +538,8 @@
    "amc": "Invesco Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 24.9438,
-   "date": "31-Dec-2026",
+   "nav": 24.8898,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -548,8 +548,8 @@
    "amc": "Invesco Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 66.0,
-   "date": "31-Dec-2026",
+   "nav": 65.84,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -558,8 +558,8 @@
    "amc": "Invesco Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 19.4598,
-   "date": "31-Dec-2026",
+   "nav": 19.4377,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -568,8 +568,8 @@
    "amc": "JM Financial Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 143.3154,
-   "date": "31-Dec-2026",
+   "nav": 143.4968,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -578,8 +578,8 @@
    "amc": "Jio BlackRock Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 10.655,
-   "date": "31-Dec-2026",
+   "nav": 10.6288,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -588,8 +588,8 @@
    "amc": "Kotak Mahindra Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 48.002,
-   "date": "31-Dec-2026",
+   "nav": 47.942,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -598,8 +598,8 @@
    "amc": "Kotak Mahindra Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 23.853,
-   "date": "31-Dec-2026",
+   "nav": 23.819,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -608,8 +608,8 @@
    "amc": "Kotak Mahindra Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 70.943,
-   "date": "31-Dec-2026",
+   "nav": 70.9067,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -618,8 +618,8 @@
    "amc": "LIC Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 241.2733,
-   "date": "31-Dec-2026",
+   "nav": 241.9863,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -628,8 +628,8 @@
    "amc": "LIC Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 15.7276,
-   "date": "31-Dec-2026",
+   "nav": 15.7702,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -638,8 +638,8 @@
    "amc": "LIC Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 95.5685,
-   "date": "31-Dec-2026",
+   "nav": 95.4918,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -648,8 +648,8 @@
    "amc": "Mahindra Manulife Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 30.47,
-   "date": "31-Dec-2026",
+   "nav": 30.4608,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -658,8 +658,8 @@
    "amc": "Mahindra Manulife Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 16.8561,
-   "date": "31-Dec-2026",
+   "nav": 16.8439,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -668,8 +668,8 @@
    "amc": "Mahindra Manulife Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 26.4088,
-   "date": "31-Dec-2026",
+   "nav": 26.3671,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -678,8 +678,8 @@
    "amc": "Mirae Asset Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 41.175,
-   "date": "31-Dec-2026",
+   "nav": 41.177,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -688,8 +688,8 @@
    "amc": "Mirae Asset Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 16.134,
-   "date": "31-Dec-2026",
+   "nav": 16.131,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -698,8 +698,8 @@
    "amc": "Mirae Asset Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 23.859,
-   "date": "31-Dec-2026",
+   "nav": 23.845,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -708,8 +708,8 @@
    "amc": "Motilal Oswal Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 23.8454,
-   "date": "31-Dec-2026",
+   "nav": 23.8553,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -718,8 +718,8 @@
    "amc": "NJ Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 14.75,
-   "date": "31-Dec-2026",
+   "nav": 14.74,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -728,8 +728,8 @@
    "amc": "Navi Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 26.4036,
-   "date": "31-Dec-2026",
+   "nav": 26.3987,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -738,8 +738,8 @@
    "amc": "Nippon India Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 216.3678,
-   "date": "31-Dec-2026",
+   "nav": 216.0994,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -748,8 +748,8 @@
    "amc": "PGIM India Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 163.11,
-   "date": "31-Dec-2026",
+   "nav": 162.71,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -758,8 +758,8 @@
    "amc": "PGIM India Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 17.04,
-   "date": "31-Dec-2026",
+   "nav": 17.02,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -768,8 +768,8 @@
    "amc": "PPFAS Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 16.2236,
-   "date": "31-Dec-2026",
+   "nav": 16.2186,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -778,8 +778,8 @@
    "amc": "PPFAS Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 11.9345,
-   "date": "31-Dec-2026",
+   "nav": 11.9319,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -788,8 +788,8 @@
    "amc": "quant Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 496.3162,
-   "date": "31-Dec-2026",
+   "nav": 496.2261,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -798,8 +798,8 @@
    "amc": "SBI Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 357.597,
-   "date": "31-Dec-2026",
+   "nav": 357.2617,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -808,8 +808,8 @@
    "amc": "SBI Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 16.8884,
-   "date": "31-Dec-2026",
+   "nav": 16.8377,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -818,8 +818,8 @@
    "amc": "SBI Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 10.7726,
-   "date": "31-Dec-2026",
+   "nav": 10.7811,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -828,8 +828,8 @@
    "amc": "SBI Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 84.4513,
-   "date": "31-Dec-2026",
+   "nav": 84.4587,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -838,8 +838,8 @@
    "amc": "Samco Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 10.95,
-   "date": "31-Dec-2026",
+   "nav": 10.94,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -848,8 +848,8 @@
    "amc": "Samco Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 10.13,
-   "date": "31-Dec-2026",
+   "nav": 10.12,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -858,8 +858,8 @@
    "amc": "Shriram Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 38.1847,
-   "date": "31-Dec-2026",
+   "nav": 38.088,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -868,8 +868,8 @@
    "amc": "Shriram Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 19.506,
-   "date": "31-Dec-2026",
+   "nav": 19.455,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -878,8 +878,8 @@
    "amc": "Sundaram Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 189.9333,
-   "date": "31-Dec-2026",
+   "nav": 189.5802,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -888,8 +888,8 @@
    "amc": "Sundaram Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 33.0491,
-   "date": "31-Dec-2026",
+   "nav": 33.0238,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -898,8 +898,8 @@
    "amc": "Sundaram Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 43.0628,
-   "date": "31-Dec-2026",
+   "nav": 42.9864,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -908,8 +908,8 @@
    "amc": "Trust Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 10.0027,
-   "date": "31-Dec-2026",
+   "nav": 10.012,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -918,8 +918,8 @@
    "amc": "Tata Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 503.7064,
-   "date": "31-Dec-2026",
+   "nav": 503.1608,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -928,8 +928,8 @@
    "amc": "Tata Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 23.5627,
-   "date": "31-Dec-2026",
+   "nav": 23.5131,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -938,8 +938,8 @@
    "amc": "The Wealth Company Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 10.1048,
-   "date": "31-Dec-2026",
+   "nav": 10.1015,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -948,8 +948,8 @@
    "amc": "Unifi Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 11.5535,
-   "date": "31-Dec-2026",
+   "nav": 11.5462,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -958,8 +958,8 @@
    "amc": "UTI Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 20.7922,
-   "date": "31-Dec-2026",
+   "nav": 20.7624,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -968,8 +968,8 @@
    "amc": "UTI Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 47.9211,
-   "date": "31-Dec-2026",
+   "nav": 47.939,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -978,8 +978,8 @@
    "amc": "UTI Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 443.5831,
-   "date": "31-Dec-2026",
+   "nav": 443.3695,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -988,8 +988,8 @@
    "amc": "UTI Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 13.7382,
-   "date": "31-Dec-2026",
+   "nav": 13.7232,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -998,8 +998,8 @@
    "amc": "UTI Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 10.2635,
-   "date": "31-Dec-2026",
+   "nav": 10.2557,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1008,8 +1008,8 @@
    "amc": "UTI Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 77.7792,
-   "date": "31-Dec-2026",
+   "nav": 77.7265,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1018,8 +1018,8 @@
    "amc": "Union Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 20.73,
-   "date": "31-Dec-2026",
+   "nav": 20.66,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1028,8 +1028,8 @@
    "amc": "Union Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 23.43,
-   "date": "31-Dec-2026",
+   "nav": 23.37,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1038,8 +1038,8 @@
    "amc": "WhiteOak Capital Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 10.891,
-   "date": "31-Dec-2026",
+   "nav": 10.907,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1048,8 +1048,8 @@
    "amc": "WhiteOak Capital Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 16.283,
-   "date": "31-Dec-2026",
+   "nav": 16.299,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1058,8 +1058,8 @@
    "amc": "WhiteOak Capital Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 14.4,
-   "date": "31-Dec-2026",
+   "nav": 14.427,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1068,8 +1068,8 @@
    "amc": "WhiteOak Capital Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 12.122,
-   "date": "31-Dec-2026",
+   "nav": 12.116,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1078,8 +1078,8 @@
    "amc": "quant Mutual Fund",
    "category": "Balanced/Hybrid",
    "plan": "Direct Plan",
-   "nav": 16.254,
-   "date": "31-Dec-2026",
+   "nav": 16.2518,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1088,8 +1088,8 @@
    "amc": "Aditya Birla Sun Life Mutual Fund",
    "category": "ELSS (tax saver)",
    "plan": "Direct Plan",
-   "nav": 71.72,
-   "date": "31-Dec-2026",
+   "nav": 71.76,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1098,8 +1098,8 @@
    "amc": "Axis Mutual Fund",
    "category": "ELSS (tax saver)",
    "plan": "Direct Plan",
-   "nav": 118.4294,
-   "date": "31-Dec-2026",
+   "nav": 118.1836,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1108,8 +1108,8 @@
    "amc": "Bandhan Mutual Fund",
    "category": "ELSS (tax saver)",
    "plan": "Direct Plan",
-   "nav": 187.271,
-   "date": "31-Dec-2026",
+   "nav": 187.296,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1118,8 +1118,8 @@
    "amc": "Bank of India Mutual Fund",
    "category": "ELSS (tax saver)",
    "plan": "Direct Plan",
-   "nav": 201.43,
-   "date": "31-Dec-2026",
+   "nav": 200.55,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1128,8 +1128,8 @@
    "amc": "Bajaj Finserv Mutual Fund",
    "category": "ELSS (tax saver)",
    "plan": "Direct Plan",
-   "nav": 12.573,
-   "date": "31-Dec-2026",
+   "nav": 12.611,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1138,8 +1138,8 @@
    "amc": "Baroda BNP Paribas Mutual Fund",
    "category": "ELSS (tax saver)",
    "plan": "Direct Plan",
-   "nav": 116.2506,
-   "date": "31-Dec-2026",
+   "nav": 116.2845,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1148,8 +1148,8 @@
    "amc": "Canara Robeco Mutual Fund",
    "category": "ELSS (tax saver)",
    "plan": "Direct Plan",
-   "nav": 211.3,
-   "date": "31-Dec-2026",
+   "nav": 210.96,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1158,8 +1158,8 @@
    "amc": "DSP Mutual Fund",
    "category": "ELSS (tax saver)",
    "plan": "Direct Plan",
-   "nav": 162.896,
-   "date": "31-Dec-2026",
+   "nav": 162.61,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1168,8 +1168,8 @@
    "amc": "Edelweiss Mutual Fund",
    "category": "ELSS (tax saver)",
    "plan": "Direct Plan",
-   "nav": 142.39,
-   "date": "31-Dec-2026",
+   "nav": 142.43,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1178,8 +1178,8 @@
    "amc": "Franklin Templeton Mutual Fund",
    "category": "ELSS (tax saver)",
    "plan": "Direct Plan",
-   "nav": 1664.2949,
-   "date": "31-Dec-2026",
+   "nav": 1662.8427,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1188,8 +1188,8 @@
    "amc": "Groww Mutual Fund",
    "category": "ELSS (tax saver)",
    "plan": "Direct Plan",
-   "nav": 22.94,
-   "date": "31-Dec-2026",
+   "nav": 22.93,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1198,8 +1198,8 @@
    "amc": "HDFC Mutual Fund",
    "category": "ELSS (tax saver)",
    "plan": "Direct Plan",
-   "nav": 1568.57,
-   "date": "31-Dec-2026",
+   "nav": 1565.996,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1208,8 +1208,8 @@
    "amc": "HSBC Mutual Fund",
    "category": "ELSS (tax saver)",
    "plan": "Direct Plan",
-   "nav": 159.0795,
-   "date": "31-Dec-2026",
+   "nav": 158.6998,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1218,8 +1218,8 @@
    "amc": "ICICI Prudential Mutual Fund",
    "category": "ELSS (tax saver)",
    "plan": "Direct Plan",
-   "nav": 1074.41,
-   "date": "31-Dec-2026",
+   "nav": 1075.51,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1228,8 +1228,8 @@
    "amc": "ITI Mutual Fund",
    "category": "ELSS (tax saver)",
    "plan": "Direct Plan",
-   "nav": 28.1722,
-   "date": "31-Dec-2026",
+   "nav": 28.2546,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1238,8 +1238,8 @@
    "amc": "Invesco Mutual Fund",
    "category": "ELSS (tax saver)",
    "plan": "Direct Plan",
-   "nav": 158.78,
-   "date": "31-Dec-2026",
+   "nav": 158.42,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1248,8 +1248,8 @@
    "amc": "JM Financial Mutual Fund",
    "category": "ELSS (tax saver)",
    "plan": "Direct Plan",
-   "nav": 60.049,
-   "date": "31-Dec-2026",
+   "nav": 60.0327,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1258,8 +1258,8 @@
    "amc": "Kotak Mahindra Mutual Fund",
    "category": "ELSS (tax saver)",
    "plan": "Direct Plan",
-   "nav": 146.674,
-   "date": "31-Dec-2026",
+   "nav": 146.444,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1268,8 +1268,8 @@
    "amc": "LIC Mutual Fund",
    "category": "ELSS (tax saver)",
    "plan": "Direct Plan",
-   "nav": 180.5363,
-   "date": "31-Dec-2026",
+   "nav": 181.7292,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1278,8 +1278,8 @@
    "amc": "Mahindra Manulife Mutual Fund",
    "category": "ELSS (tax saver)",
    "plan": "Direct Plan",
-   "nav": 33.809,
-   "date": "31-Dec-2026",
+   "nav": 33.8334,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1288,8 +1288,8 @@
    "amc": "Mirae Asset Mutual Fund",
    "category": "ELSS (tax saver)",
    "plan": "Direct Plan",
-   "nav": 59.004,
-   "date": "31-Dec-2026",
+   "nav": 58.958,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1298,8 +1298,8 @@
    "amc": "Motilal Oswal Mutual Fund",
    "category": "ELSS (tax saver)",
    "plan": "Direct Plan",
-   "nav": 64.9109,
-   "date": "31-Dec-2026",
+   "nav": 65.254,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1308,8 +1308,8 @@
    "amc": "Navi Mutual Fund",
    "category": "ELSS (tax saver)",
    "plan": "Direct Plan",
-   "nav": 15.4088,
-   "date": "31-Dec-2026",
+   "nav": 15.3877,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1318,8 +1318,8 @@
    "amc": "NJ Mutual Fund",
    "category": "ELSS (tax saver)",
    "plan": "Direct Plan",
-   "nav": 14.46,
-   "date": "31-Dec-2026",
+   "nav": 14.4,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1328,8 +1328,8 @@
    "amc": "Nippon India Mutual Fund",
    "category": "ELSS (tax saver)",
    "plan": "Direct Plan",
-   "nav": 149.7585,
-   "date": "31-Dec-2026",
+   "nav": 149.669,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1338,8 +1338,8 @@
    "amc": "PGIM India Mutual Fund",
    "category": "ELSS (tax saver)",
    "plan": "Direct Plan",
-   "nav": 42.83,
-   "date": "31-Dec-2026",
+   "nav": 42.8,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1348,8 +1348,8 @@
    "amc": "PPFAS Mutual Fund",
    "category": "ELSS (tax saver)",
    "plan": "Direct Plan",
-   "nav": 33.1604,
-   "date": "31-Dec-2026",
+   "nav": 33.1623,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1358,8 +1358,8 @@
    "amc": "quant Mutual Fund",
    "category": "ELSS (tax saver)",
    "plan": "Direct Plan",
-   "nav": 465.5435,
-   "date": "31-Dec-2026",
+   "nav": 464.335,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1368,8 +1368,8 @@
    "amc": "Quantum Mutual Fund",
    "category": "ELSS (tax saver)",
    "plan": "Direct Plan",
-   "nav": 128.73,
-   "date": "31-Dec-2026",
+   "nav": 128.55,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1378,8 +1378,8 @@
    "amc": "SBI Mutual Fund",
    "category": "ELSS (tax saver)",
    "plan": "Direct Plan",
-   "nav": 475.512,
-   "date": "31-Dec-2026",
+   "nav": 474.8521,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1388,8 +1388,8 @@
    "amc": "Samco Mutual Fund",
    "category": "ELSS (tax saver)",
    "plan": "Direct Plan",
-   "nav": 14.24,
-   "date": "31-Dec-2026",
+   "nav": 14.15,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1398,8 +1398,8 @@
    "amc": "Shriram Mutual Fund",
    "category": "ELSS (tax saver)",
    "plan": "Direct Plan",
-   "nav": 24.1926,
-   "date": "31-Dec-2026",
+   "nav": 24.1894,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1408,8 +1408,8 @@
    "amc": "Sundaram Mutual Fund",
    "category": "ELSS (tax saver)",
    "plan": "Direct Plan",
-   "nav": 545.9913,
-   "date": "31-Dec-2026",
+   "nav": 545.7563,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1418,8 +1418,8 @@
    "amc": "Tata Mutual Fund",
    "category": "ELSS (tax saver)",
    "plan": "Direct Plan",
-   "nav": 54.6885,
-   "date": "31-Dec-2026",
+   "nav": 54.6533,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1428,8 +1428,8 @@
    "amc": "Taurus Mutual Fund",
    "category": "ELSS (tax saver)",
    "plan": "Direct Plan",
-   "nav": 211.15,
-   "date": "31-Dec-2026",
+   "nav": 211.21,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1438,8 +1438,8 @@
    "amc": "UTI Mutual Fund",
    "category": "ELSS (tax saver)",
    "plan": "Direct Plan",
-   "nav": 232.3319,
-   "date": "31-Dec-2026",
+   "nav": 231.7359,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1448,8 +1448,8 @@
    "amc": "Union Mutual Fund",
    "category": "ELSS (tax saver)",
    "plan": "Direct Plan",
-   "nav": 75.05,
-   "date": "31-Dec-2026",
+   "nav": 74.85,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1458,8 +1458,8 @@
    "amc": "WhiteOak Capital Mutual Fund",
    "category": "ELSS (tax saver)",
    "plan": "Direct Plan",
-   "nav": 20.063,
-   "date": "31-Dec-2026",
+   "nav": 20.106,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1468,8 +1468,8 @@
    "amc": "360 ONE Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 17.4732,
-   "date": "31-Dec-2026",
+   "nav": 17.4672,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1478,8 +1478,8 @@
    "amc": "Abakkus Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 11.425,
-   "date": "31-Dec-2026",
+   "nav": 11.412,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1488,8 +1488,8 @@
    "amc": "Aditya Birla Sun Life Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 2265.89,
-   "date": "31-Dec-2026",
+   "nav": 2263.21,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1498,8 +1498,8 @@
    "amc": "Aditya Birla Sun Life Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 23.26,
-   "date": "31-Dec-2026",
+   "nav": 23.28,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1508,8 +1508,8 @@
    "amc": "AlphaGrep Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 9.9147,
-   "date": "31-Dec-2026",
+   "nav": 9.9046,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1518,8 +1518,8 @@
    "amc": "Axis Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 33.26,
-   "date": "31-Dec-2026",
+   "nav": 33.2,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1529,7 +1529,7 @@
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
    "nav": 22.36,
-   "date": "31-Dec-2026",
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1538,8 +1538,8 @@
    "amc": "Bandhan Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 239.761,
-   "date": "31-Dec-2026",
+   "nav": 239.488,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1548,8 +1548,8 @@
    "amc": "Bandhan Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 18.929,
-   "date": "31-Dec-2026",
+   "nav": 18.935,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1558,8 +1558,8 @@
    "amc": "Bank of India Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 42.69,
-   "date": "31-Dec-2026",
+   "nav": 42.66,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1568,8 +1568,8 @@
    "amc": "Bank of India Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 20.94,
-   "date": "31-Dec-2026",
+   "nav": 20.96,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1578,8 +1578,8 @@
    "amc": "Bajaj Finserv Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 17.172,
-   "date": "31-Dec-2026",
+   "nav": 17.182,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1588,8 +1588,8 @@
    "amc": "Bajaj Finserv Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 12.751,
-   "date": "31-Dec-2026",
+   "nav": 12.75,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1598,8 +1598,8 @@
    "amc": "Baroda BNP Paribas Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 16.9594,
-   "date": "31-Dec-2026",
+   "nav": 16.9545,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1608,8 +1608,8 @@
    "amc": "Baroda BNP Paribas Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 338.9187,
-   "date": "31-Dec-2026",
+   "nav": 338.4761,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1618,8 +1618,8 @@
    "amc": "Canara Robeco Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 412.54,
-   "date": "31-Dec-2026",
+   "nav": 412.25,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1628,8 +1628,8 @@
    "amc": "Canara Robeco Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 16.03,
-   "date": "31-Dec-2026",
+   "nav": 16.02,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1638,8 +1638,8 @@
    "amc": "Capitalmind Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 10.6717,
-   "date": "31-Dec-2026",
+   "nav": 10.6272,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1648,8 +1648,8 @@
    "amc": "DSP Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 120.623,
-   "date": "31-Dec-2026",
+   "nav": 120.307,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1658,8 +1658,8 @@
    "amc": "DSP Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 12.917,
-   "date": "31-Dec-2026",
+   "nav": 12.904,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1668,8 +1668,8 @@
    "amc": "Edelweiss Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 47.278,
-   "date": "31-Dec-2026",
+   "nav": 47.268,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1678,8 +1678,8 @@
    "amc": "Edelweiss Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 16.8871,
-   "date": "31-Dec-2026",
+   "nav": 16.8729,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1688,8 +1688,8 @@
    "amc": "Franklin Templeton Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 1865.7163,
-   "date": "31-Dec-2026",
+   "nav": 1865.0596,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1698,8 +1698,8 @@
    "amc": "Franklin Templeton Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 11.1038,
-   "date": "31-Dec-2026",
+   "nav": 11.0848,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1708,8 +1708,8 @@
    "amc": "Groww Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 12.7894,
-   "date": "31-Dec-2026",
+   "nav": 12.8106,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1718,8 +1718,8 @@
    "amc": "HDFC Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 2430.255,
-   "date": "31-Dec-2026",
+   "nav": 2428.712,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1728,8 +1728,8 @@
    "amc": "HDFC Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 20.136,
-   "date": "31-Dec-2026",
+   "nav": 20.105,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1738,8 +1738,8 @@
    "amc": "HSBC Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 268.3242,
-   "date": "31-Dec-2026",
+   "nav": 268.6473,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1748,8 +1748,8 @@
    "amc": "HSBC Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 21.7194,
-   "date": "31-Dec-2026",
+   "nav": 21.7357,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1758,8 +1758,8 @@
    "amc": "Helios Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 17.23,
-   "date": "31-Dec-2026",
+   "nav": 17.19,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1768,8 +1768,8 @@
    "amc": "ICICI Prudential Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 22.62,
-   "date": "31-Dec-2026",
+   "nav": 22.67,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1778,8 +1778,8 @@
    "amc": "ICICI Prudential Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 922.89,
-   "date": "31-Dec-2026",
+   "nav": 921.77,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1788,8 +1788,8 @@
    "amc": "ITI Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 22.6353,
-   "date": "31-Dec-2026",
+   "nav": 22.6583,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1798,8 +1798,8 @@
    "amc": "ITI Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 31.5513,
-   "date": "31-Dec-2026",
+   "nav": 31.5558,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1808,8 +1808,8 @@
    "amc": "Invesco Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 22.42,
-   "date": "31-Dec-2026",
+   "nav": 22.44,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1818,8 +1818,8 @@
    "amc": "Invesco Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 172.29,
-   "date": "31-Dec-2026",
+   "nav": 172.22,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1828,8 +1828,8 @@
    "amc": "JM Financial Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 118.1585,
-   "date": "31-Dec-2026",
+   "nav": 118.0112,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1838,8 +1838,8 @@
    "amc": "Jio BlackRock Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 9.9948,
-   "date": "31-Dec-2026",
+   "nav": 9.9604,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1848,8 +1848,8 @@
    "amc": "Kotak Mahindra Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 100.722,
-   "date": "31-Dec-2026",
+   "nav": 100.59,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1858,8 +1858,8 @@
    "amc": "Kotak Mahindra Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 21.813,
-   "date": "31-Dec-2026",
+   "nav": 21.826,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1868,8 +1868,8 @@
    "amc": "LIC Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 125.6844,
-   "date": "31-Dec-2026",
+   "nav": 125.8275,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1878,8 +1878,8 @@
    "amc": "LIC Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 20.3486,
-   "date": "31-Dec-2026",
+   "nav": 20.3512,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1888,8 +1888,8 @@
    "amc": "Mahindra Manulife Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 17.9531,
-   "date": "31-Dec-2026",
+   "nav": 17.9366,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1898,8 +1898,8 @@
    "amc": "Mahindra Manulife Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 46.2966,
-   "date": "31-Dec-2026",
+   "nav": 46.3218,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1908,8 +1908,8 @@
    "amc": "Mirae Asset Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 17.92,
-   "date": "31-Dec-2026",
+   "nav": 17.917,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1918,8 +1918,8 @@
    "amc": "Mirae Asset Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 15.503,
-   "date": "31-Dec-2026",
+   "nav": 15.474,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1928,8 +1928,8 @@
    "amc": "Motilal Oswal Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 72.1744,
-   "date": "31-Dec-2026",
+   "nav": 72.0214,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1938,8 +1938,8 @@
    "amc": "Motilal Oswal Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Unspecified",
-   "nav": 16.5298,
-   "date": "31-Dec-2026",
+   "nav": 16.5435,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1948,8 +1948,8 @@
    "amc": "NJ Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 13.78,
-   "date": "31-Dec-2026",
+   "nav": 13.77,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1958,8 +1958,8 @@
    "amc": "Navi Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 29.3623,
-   "date": "31-Dec-2026",
+   "nav": 29.3902,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1968,8 +1968,8 @@
    "amc": "Nippon India Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 18.2963,
-   "date": "31-Dec-2026",
+   "nav": 18.2637,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1978,8 +1978,8 @@
    "amc": "Nippon India Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 333.5798,
-   "date": "31-Dec-2026",
+   "nav": 333.0628,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1988,8 +1988,8 @@
    "amc": "Old Bridge Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 11.03,
-   "date": "31-Dec-2026",
+   "nav": 11.0,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -1998,8 +1998,8 @@
    "amc": "PGIM India Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 46.75,
-   "date": "31-Dec-2026",
+   "nav": 46.68,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2008,8 +2008,8 @@
    "amc": "PGIM India Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 11.63,
-   "date": "31-Dec-2026",
+   "nav": 11.64,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2018,8 +2018,8 @@
    "amc": "PPFAS Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 95.7307,
-   "date": "31-Dec-2026",
+   "nav": 95.5684,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2028,8 +2028,8 @@
    "amc": "quant Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 117.0837,
-   "date": "31-Dec-2026",
+   "nav": 117.1564,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2038,8 +2038,8 @@
    "amc": "quant Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 703.6985,
-   "date": "31-Dec-2026",
+   "nav": 704.3781,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2048,8 +2048,8 @@
    "amc": "Quantum Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 10.2,
-   "date": "31-Dec-2026",
+   "nav": 10.22,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2058,8 +2058,8 @@
    "amc": "SBI Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 128.2095,
-   "date": "31-Dec-2026",
+   "nav": 128.4247,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2068,8 +2068,8 @@
    "amc": "SBI Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 18.4464,
-   "date": "31-Dec-2026",
+   "nav": 18.4202,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2078,8 +2078,8 @@
    "amc": "Samco Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 9.42,
-   "date": "31-Dec-2026",
+   "nav": 9.39,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2088,8 +2088,8 @@
    "amc": "Shriram Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 23.1738,
-   "date": "31-Dec-2026",
+   "nav": 23.1534,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2098,8 +2098,8 @@
    "amc": "Sundaram Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 15.6618,
-   "date": "31-Dec-2026",
+   "nav": 15.655,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2108,8 +2108,8 @@
    "amc": "Sundaram Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 437.7125,
-   "date": "31-Dec-2026",
+   "nav": 437.9951,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2118,8 +2118,8 @@
    "amc": "Tata Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 16.3709,
-   "date": "31-Dec-2026",
+   "nav": 16.3323,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2128,8 +2128,8 @@
    "amc": "Trust Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 13.64,
-   "date": "31-Dec-2026",
+   "nav": 13.65,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2138,8 +2138,8 @@
    "amc": "Trust Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 12.67,
-   "date": "31-Dec-2026",
+   "nav": 12.68,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2148,8 +2148,8 @@
    "amc": "Tata Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 26.6763,
-   "date": "31-Dec-2026",
+   "nav": 26.6521,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2158,8 +2158,8 @@
    "amc": "Taurus Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 264.35,
-   "date": "31-Dec-2026",
+   "nav": 265.28,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2168,8 +2168,8 @@
    "amc": "The Wealth Company Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 9.678,
-   "date": "31-Dec-2026",
+   "nav": 9.6779,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2178,8 +2178,8 @@
    "amc": "The Wealth Company Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 10.2883,
-   "date": "31-Dec-2026",
+   "nav": 10.2443,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2188,8 +2188,8 @@
    "amc": "Unifi Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 11.1959,
-   "date": "31-Dec-2026",
+   "nav": 11.1855,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2198,8 +2198,8 @@
    "amc": "UTI Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 366.6192,
-   "date": "31-Dec-2026",
+   "nav": 367.64,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2208,8 +2208,8 @@
    "amc": "UTI Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 10.987,
-   "date": "31-Dec-2026",
+   "nav": 10.9918,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2218,8 +2218,8 @@
    "amc": "Union Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 63.25,
-   "date": "31-Dec-2026",
+   "nav": 63.01,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2228,8 +2228,8 @@
    "amc": "Union Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 19.09,
-   "date": "31-Dec-2026",
+   "nav": 19.07,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2238,8 +2238,8 @@
    "amc": "WhiteOak Capital Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 19.96,
-   "date": "31-Dec-2026",
+   "nav": 20.009,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2248,8 +2248,1711 @@
    "amc": "WhiteOak Capital Mutual Fund",
    "category": "Flexi/Multi cap",
    "plan": "Direct Plan",
-   "nav": 17.444,
-   "date": "31-Dec-2026",
+   "nav": 17.491,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "153531",
+   "name": "ANGEL ONE NIFTY 50 ETF",
+   "amc": "Angel One Mutual Fund",
+   "category": "Index: Nifty 50",
+   "plan": "ETF",
+   "nav": 10.4558,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "AONENIFTY"
+   ]
+  },
+  {
+   "code": "153529",
+   "name": "ANGEL ONE NIFTY 50 INDEX FUND",
+   "amc": "Angel One Mutual Fund",
+   "category": "Index: Nifty 50",
+   "plan": "Direct Plan",
+   "nav": 10.4193,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "115512",
+   "name": "Aditya Birla Sun Life Nifty 50 ETF",
+   "amc": "Aditya Birla Sun Life Mutual Fund",
+   "category": "Index: Nifty 50",
+   "plan": "ETF",
+   "nav": 29.6832,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "BSLNIFTY"
+   ]
+  },
+  {
+   "code": "119648",
+   "name": "Aditya Birla Sun Life Nifty 50 Index Fund",
+   "amc": "Aditya Birla Sun Life Mutual Fund",
+   "category": "Index: Nifty 50",
+   "plan": "Direct Plan",
+   "nav": 264.193,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "141545",
+   "name": "Axis Nifty 50 ETF",
+   "amc": "Axis Mutual Fund",
+   "category": "Index: Nifty 50",
+   "plan": "ETF",
+   "nav": 280.2525,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "NIFTYAXIS"
+   ]
+  },
+  {
+   "code": "149373",
+   "name": "Axis Nifty 50 Index Fund",
+   "amc": "Axis Mutual Fund",
+   "category": "Index: Nifty 50",
+   "plan": "Direct Plan",
+   "nav": 15.3886,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "139839",
+   "name": "BANDHAN Nifty 50 ETF",
+   "amc": "Bandhan Mutual Fund",
+   "category": "Index: Nifty 50",
+   "plan": "ETF",
+   "nav": 279.8003,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "IDFNIFTYET"
+   ]
+  },
+  {
+   "code": "118482",
+   "name": "BANDHAN Nifty 50 Index Fund",
+   "amc": "Bandhan Mutual Fund",
+   "category": "Index: Nifty 50",
+   "plan": "Direct Plan",
+   "nav": 56.6622,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "152356",
+   "name": "Bajaj Finserv Nifty 50 ETF",
+   "amc": "Bajaj Finserv Mutual Fund",
+   "category": "Index: Nifty 50",
+   "plan": "ETF",
+   "nav": 260.5967,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "NIFTYBETF"
+   ]
+  },
+  {
+   "code": "153506",
+   "name": "Bajaj Finserv Nifty 50 Index Fund",
+   "amc": "Bajaj Finserv Mutual Fund",
+   "category": "Index: Nifty 50",
+   "plan": "Direct Plan",
+   "nav": 10.3329,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "152329",
+   "name": "Baroda BNP Paribas Nifty 50 Index Fund",
+   "amc": "Baroda BNP Paribas Mutual Fund",
+   "category": "Index: Nifty 50",
+   "plan": "Direct Plan",
+   "nav": 11.9442,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "154301",
+   "name": "Choice Nifty 50 Index Fund",
+   "amc": "Choice Mutual Fund",
+   "category": "Index: Nifty 50",
+   "plan": "Direct Plan",
+   "nav": 10.9428,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "149392",
+   "name": "DSP Nifty 50 ETF",
+   "amc": "DSP Mutual Fund",
+   "category": "Index: Nifty 50",
+   "plan": "ETF",
+   "nav": 266.7979,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "NIFTYADD"
+   ]
+  },
+  {
+   "code": "146376",
+   "name": "DSP Nifty 50 Index Fund",
+   "amc": "DSP Mutual Fund",
+   "category": "Index: Nifty 50",
+   "plan": "Direct Plan",
+   "nav": 24.9855,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "153966",
+   "name": "Edelweiss Nifty 50 ETF",
+   "amc": "Edelweiss Mutual Fund",
+   "category": "Index: Nifty 50",
+   "plan": "ETF",
+   "nav": 25.5645,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "ENIFTY"
+   ]
+  },
+  {
+   "code": "149250",
+   "name": "Edelweiss Nifty 50 Index Fund",
+   "amc": "Edelweiss Mutual Fund",
+   "category": "Index: Nifty 50",
+   "plan": "Direct Plan",
+   "nav": 15.0223,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "118581",
+   "name": "Franklin India NSE Nifty 50 Index Fund",
+   "amc": "Franklin Templeton Mutual Fund",
+   "category": "Index: Nifty 50",
+   "plan": "Direct Plan",
+   "nav": 216.4852,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "153699",
+   "name": "Groww Nifty 50 ETF",
+   "amc": "Groww Mutual Fund",
+   "category": "Index: Nifty 50",
+   "plan": "ETF",
+   "nav": 10.2287,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "GROWWNIFTY"
+   ]
+  },
+  {
+   "code": "153704",
+   "name": "Groww Nifty 50 Index Fund",
+   "amc": "Groww Mutual Fund",
+   "category": "Index: Nifty 50",
+   "plan": "Direct Plan",
+   "nav": 10.1411,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "135853",
+   "name": "HDFC NIFTY 50 ETF",
+   "amc": "HDFC Mutual Fund",
+   "category": "Index: Nifty 50",
+   "plan": "ETF",
+   "nav": 285.3361,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "HDFCNIFTY"
+   ]
+  },
+  {
+   "code": "119063",
+   "name": "HDFC Nifty 50 Index Fund",
+   "amc": "HDFC Mutual Fund",
+   "category": "Index: Nifty 50",
+   "plan": "Direct Plan",
+   "nav": 247.3846,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "151157",
+   "name": "HSBC NIFTY 50 Index Fund",
+   "amc": "HSBC Mutual Fund",
+   "category": "Index: Nifty 50",
+   "plan": "Direct Plan",
+   "nav": 29.9582,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "121366",
+   "name": "ICICI Prudential Nifty 50 ETF",
+   "amc": "ICICI Prudential Mutual Fund",
+   "category": "Index: Nifty 50",
+   "plan": "ETF",
+   "nav": 287.0092,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "NIFTYIETF",
+    "ICICINIFTY"
+   ]
+  },
+  {
+   "code": "120620",
+   "name": "ICICI Prudential Nifty 50 Index Fund",
+   "amc": "ICICI Prudential Mutual Fund",
+   "category": "Index: Nifty 50",
+   "plan": "Direct Plan",
+   "nav": 267.5895,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "115284",
+   "name": "Invesco India Nifty 50 Exchange Traded Fund",
+   "amc": "Invesco Mutual Fund",
+   "category": "Index: Nifty 50",
+   "plan": "ETF",
+   "nav": 290.403,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "IVZINNIFTY"
+   ]
+  },
+  {
+   "code": "154550",
+   "name": "JioBlackRock Nifty 50 ETF",
+   "amc": "Jio BlackRock Mutual Fund",
+   "category": "Index: Nifty 50",
+   "plan": "ETF",
+   "nav": 12.9689,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "NIFTYJBLK"
+   ]
+  },
+  {
+   "code": "153787",
+   "name": "JioBlackRock Nifty 50 Index Fund",
+   "amc": "Jio BlackRock Mutual Fund",
+   "category": "Index: Nifty 50",
+   "plan": "Direct Plan",
+   "nav": 10.2613,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "112351",
+   "name": "Kotak Nifty 50 ETF",
+   "amc": "Kotak Mahindra Mutual Fund",
+   "category": "Index: Nifty 50",
+   "plan": "ETF",
+   "nav": 281.0367,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "NIFTY1",
+    "KOTAKNIFTY"
+   ]
+  },
+  {
+   "code": "148978",
+   "name": "Kotak Nifty 50 Index Fund",
+   "amc": "Kotak Mahindra Mutual Fund",
+   "category": "Index: Nifty 50",
+   "plan": "Direct Plan",
+   "nav": 16.82,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "135607",
+   "name": "LIC MF Nifty 50 ETF",
+   "amc": "LIC Mutual Fund",
+   "category": "Index: Nifty 50",
+   "plan": "ETF",
+   "nav": 284.0701,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "LICNETFN50"
+   ]
+  },
+  {
+   "code": "120307",
+   "name": "LIC MF Nifty 50 Index Fund",
+   "amc": "LIC Mutual Fund",
+   "category": "Index: Nifty 50",
+   "plan": "Direct Plan",
+   "nav": 151.4128,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "145633",
+   "name": "Mirae Asset Nifty 50 ETF",
+   "amc": "Mirae Asset Mutual Fund",
+   "category": "Index: Nifty 50",
+   "plan": "ETF",
+   "nav": 275.421,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "NIFTYETF",
+    "MAN50ETF"
+   ]
+  },
+  {
+   "code": "152972",
+   "name": "Mirae Asset Nifty 50 Index Fund",
+   "amc": "Mirae Asset Mutual Fund",
+   "category": "Index: Nifty 50",
+   "plan": "Direct Plan",
+   "nav": 10.5538,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "113069",
+   "name": "Motilal Oswal Nifty 50 ETF",
+   "amc": "Motilal Oswal Mutual Fund",
+   "category": "Index: Nifty 50",
+   "plan": "ETF",
+   "nav": 265.0668,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "MONIFTY"
+   ]
+  },
+  {
+   "code": "147794",
+   "name": "Motilal Oswal Nifty 50 Index Fund",
+   "amc": "Motilal Oswal Mutual Fund",
+   "category": "Index: Nifty 50",
+   "plan": "Direct Plan",
+   "nav": 22.0777,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "149039",
+   "name": "Navi Nifty 50 Index Fund",
+   "amc": "Navi Mutual Fund",
+   "category": "Index: Nifty 50",
+   "plan": "Direct Plan",
+   "nav": 16.7125,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "140084",
+   "name": "Nippon India ETF Nifty 50 BeES",
+   "amc": "Nippon India Mutual Fund",
+   "category": "Index: Nifty 50",
+   "plan": "ETF",
+   "nav": 288.4688,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "NIFTYBEES"
+   ]
+  },
+  {
+   "code": "118741",
+   "name": "Nippon India Index Fund - Nifty 50 Plan",
+   "amc": "Nippon India Mutual Fund",
+   "category": "Index: Nifty 50",
+   "plan": "Direct Plan",
+   "nav": 46.7188,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "108479",
+   "name": "Quantum Nifty 50 ETF",
+   "amc": "Quantum Mutual Fund",
+   "category": "Index: Nifty 50",
+   "plan": "ETF",
+   "nav": 278.6718,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "QNIFTY"
+   ]
+  },
+  {
+   "code": "119827",
+   "name": "SBI NIFTY INDEX FUND",
+   "amc": "SBI Mutual Fund",
+   "category": "Index: Nifty 50",
+   "plan": "Direct Plan",
+   "nav": 236.53,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "135106",
+   "name": "SBI Nifty 50 ETF",
+   "amc": "SBI Mutual Fund",
+   "category": "Index: Nifty 50",
+   "plan": "ETF",
+   "nav": 272.6172,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "SBINIFTY50",
+    "SETFNIF50"
+   ]
+  },
+  {
+   "code": "145801",
+   "name": "Tata Nifty 50 Exchange Traded Fund",
+   "amc": "Tata Mutual Fund",
+   "category": "Index: Nifty 50",
+   "plan": "ETF",
+   "nav": 275.714,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "NETF"
+   ]
+  },
+  {
+   "code": "119288",
+   "name": "Tata Nifty 50 Index Fund",
+   "amc": "Tata Mutual Fund",
+   "category": "Index: Nifty 50",
+   "plan": "Direct Plan",
+   "nav": 172.0913,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "118881",
+   "name": "Taurus Nifty 50 Index Fund",
+   "amc": "Taurus Mutual Fund",
+   "category": "Index: Nifty 50",
+   "plan": "Direct Plan",
+   "nav": 51.3009,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "135320",
+   "name": "UTI Nifty 50 ETF",
+   "amc": "UTI Mutual Fund",
+   "category": "Index: Nifty 50",
+   "plan": "ETF",
+   "nav": 280.725,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "NIFTYBETA",
+    "UTINIFTETF"
+   ]
+  },
+  {
+   "code": "120716",
+   "name": "UTI Nifty 50 Index Fund",
+   "amc": "UTI Mutual Fund",
+   "category": "Index: Nifty 50",
+   "plan": "Direct Plan",
+   "nav": 178.0366,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "153905",
+   "name": "Zerodha CASE Nifty 50 ETF",
+   "amc": "Zerodha CASE Mutual Fund",
+   "category": "Index: Nifty 50",
+   "plan": "ETF",
+   "nav": 10.1737,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "NIFTYCASE"
+   ]
+  },
+  {
+   "code": "153906",
+   "name": "Zerodha CASE Nifty 50 Index Fund",
+   "amc": "Zerodha CASE Mutual Fund",
+   "category": "Index: Nifty 50",
+   "plan": "Direct Plan",
+   "nav": 10.1314,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "154814",
+   "name": "quant Nifty 50 Index Fund",
+   "amc": "quant Mutual Fund",
+   "category": "Index: Nifty 50",
+   "plan": "Direct Plan",
+   "nav": 11.0811,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "148807",
+   "name": "Aditya Birla Sun Life Nifty Midcap 150 Index Fund",
+   "amc": "Aditya Birla Sun Life Mutual Fund",
+   "category": "Index: Nifty Midcap 150",
+   "plan": "Direct Plan",
+   "nav": 25.1944,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "152855",
+   "name": "Bandhan Nifty Midcap 150 Index Fund",
+   "amc": "Bandhan Mutual Fund",
+   "category": "Index: Nifty Midcap 150",
+   "plan": "Direct Plan",
+   "nav": 10.1406,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "153000",
+   "name": "Baroda BNP Paribas Nifty Midcap 150 Index Fund",
+   "amc": "Baroda BNP Paribas Mutual Fund",
+   "category": "Index: Nifty Midcap 150",
+   "plan": "Direct Plan",
+   "nav": 10.7025,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "154025",
+   "name": "DSP Nifty Midcap 150 ETF",
+   "amc": "DSP Mutual Fund",
+   "category": "Index: Nifty Midcap 150",
+   "plan": "ETF",
+   "nav": 22.3171,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "MIDCAPADD"
+   ]
+  },
+  {
+   "code": "154014",
+   "name": "DSP Nifty Midcap 150 Index Fund",
+   "amc": "DSP Mutual Fund",
+   "category": "Index: Nifty Midcap 150",
+   "plan": "Direct Plan",
+   "nav": 10.1713,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "153940",
+   "name": "Groww Nifty Midcap 150 ETF",
+   "amc": "Groww Mutual Fund",
+   "category": "Index: Nifty Midcap 150",
+   "plan": "ETF",
+   "nav": 223.2382,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "GROWWMC150"
+   ]
+  },
+  {
+   "code": "153939",
+   "name": "Groww Nifty Midcap 150 Index Fund",
+   "amc": "Groww Mutual Fund",
+   "category": "Index: Nifty Midcap 150",
+   "plan": "Direct Plan",
+   "nav": 9.9659,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "151374",
+   "name": "HDFC NIFTY Midcap 150 ETF",
+   "amc": "HDFC Mutual Fund",
+   "category": "Index: Nifty Midcap 150",
+   "plan": "ETF",
+   "nav": 22.569,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "HDFCMID150"
+   ]
+  },
+  {
+   "code": "151724",
+   "name": "HDFC NIFTY Midcap 150 Index Fund",
+   "amc": "HDFC Mutual Fund",
+   "category": "Index: Nifty Midcap 150",
+   "plan": "Direct Plan",
+   "nav": 19.0341,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "147921",
+   "name": "ICICI Prudential Nifty Midcap 150 ETF",
+   "amc": "ICICI Prudential Mutual Fund",
+   "category": "Index: Nifty Midcap 150",
+   "plan": "ETF",
+   "nav": 23.0565,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "MIDCAPIETF"
+   ]
+  },
+  {
+   "code": "149389",
+   "name": "ICICI Prudential Nifty Midcap 150 Index Fund",
+   "amc": "ICICI Prudential Mutual Fund",
+   "category": "Index: Nifty Midcap 150",
+   "plan": "Direct Plan",
+   "nav": 19.9443,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "153788",
+   "name": "JioBlackRock Nifty Midcap 150 Index Fund",
+   "amc": "Jio BlackRock Mutual Fund",
+   "category": "Index: Nifty Midcap 150",
+   "plan": "Direct Plan",
+   "nav": 10.5015,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "153398",
+   "name": "Kotak Nifty Midcap 150 ETF",
+   "amc": "Kotak Mahindra Mutual Fund",
+   "category": "Index: Nifty Midcap 150",
+   "plan": "ETF",
+   "nav": 22.665,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "MID150"
+   ]
+  },
+  {
+   "code": "153401",
+   "name": "Kotak Nifty Midcap 150 Index Fund",
+   "amc": "Kotak Mahindra Mutual Fund",
+   "category": "Index: Nifty Midcap 150",
+   "plan": "Direct Plan",
+   "nav": 11.463,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "149918",
+   "name": "Mirae Asset Nifty Midcap 150 ETF",
+   "amc": "Mirae Asset Mutual Fund",
+   "category": "Index: Nifty Midcap 150",
+   "plan": "ETF",
+   "nav": 22.7988,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "MIDCAPETF"
+   ]
+  },
+  {
+   "code": "147622",
+   "name": "Motilal Oswal Nifty Midcap 150 Index Fund",
+   "amc": "Motilal Oswal Mutual Fund",
+   "category": "Index: Nifty Midcap 150",
+   "plan": "Direct Plan",
+   "nav": 40.4506,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "149892",
+   "name": "Navi Nifty Midcap 150 Index Fund",
+   "amc": "Navi Mutual Fund",
+   "category": "Index: Nifty Midcap 150",
+   "plan": "Unspecified",
+   "nav": 21.089,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "146271",
+   "name": "Nippon India ETF Nifty Midcap 150",
+   "amc": "Nippon India Mutual Fund",
+   "category": "Index: Nifty Midcap 150",
+   "plan": "ETF",
+   "nav": 230.7018,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "MID150BEES"
+   ]
+  },
+  {
+   "code": "148726",
+   "name": "Nippon India Nifty Midcap 150 Index Fund",
+   "amc": "Nippon India Mutual Fund",
+   "category": "Index: Nifty Midcap 150",
+   "plan": "Direct Plan",
+   "nav": 25.8401,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "154305",
+   "name": "SBI Nifty Midcap 150 ETF",
+   "amc": "SBI Mutual Fund",
+   "category": "Index: Nifty Midcap 150",
+   "plan": "ETF",
+   "nav": 22.3385,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "SBIMID150"
+   ]
+  },
+  {
+   "code": "150673",
+   "name": "SBI Nifty Midcap 150 Index Fund",
+   "amc": "SBI Mutual Fund",
+   "category": "Index: Nifty Midcap 150",
+   "plan": "Direct Plan",
+   "nav": 19.4355,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "153581",
+   "name": "Tata Nifty Midcap 150 Index Fund",
+   "amc": "Tata Mutual Fund",
+   "category": "Index: Nifty Midcap 150",
+   "plan": "Direct Plan",
+   "nav": 10.6083,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "152050",
+   "name": "UTI Nifty Midcap 150 Exchange Traded Fund",
+   "amc": "UTI Mutual Fund",
+   "category": "Index: Nifty Midcap 150",
+   "plan": "ETF",
+   "nav": 225.4008,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "MIDCAPBETA"
+   ]
+  },
+  {
+   "code": "153089",
+   "name": "UTI Nifty Midcap 150 Index Fund",
+   "amc": "UTI Mutual Fund",
+   "category": "Index: Nifty Midcap 150",
+   "plan": "Direct Plan",
+   "nav": 10.688,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "152668",
+   "name": "Zerodha CASE Nifty Midcap 150 ETF",
+   "amc": "Zerodha CASE Mutual Fund",
+   "category": "Index: Nifty Midcap 150",
+   "plan": "ETF",
+   "nav": 11.2479,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "MID150CASE"
+   ]
+  },
+  {
+   "code": "154818",
+   "name": "quant Nifty Midcap 150 Index Fund",
+   "amc": "quant Mutual Fund",
+   "category": "Index: Nifty Midcap 150",
+   "plan": "Direct Plan",
+   "nav": 10.485,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "145881",
+   "name": "Aditya Birla Sun Life Nifty Next 50 ETF",
+   "amc": "Aditya Birla Sun Life Mutual Fund",
+   "category": "Index: Nifty Next 50",
+   "plan": "ETF",
+   "nav": 75.3651,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "ABSLNN50ET"
+   ]
+  },
+  {
+   "code": "149838",
+   "name": "Aditya Birla Sun Life Nifty Next 50 Index Fund",
+   "amc": "Aditya Birla Sun Life Mutual Fund",
+   "category": "Index: Nifty Next 50",
+   "plan": "Direct Plan",
+   "nav": 17.7929,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "149466",
+   "name": "Axis Nifty Next 50 Index Fund",
+   "amc": "Axis Mutual Fund",
+   "category": "Index: Nifty Next 50",
+   "plan": "Direct Plan",
+   "nav": 17.7531,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "153479",
+   "name": "Bajaj Finserv Nifty Next 50 Index Fund",
+   "amc": "Bajaj Finserv Mutual Fund",
+   "category": "Index: Nifty Next 50",
+   "plan": "Direct Plan",
+   "nav": 11.3862,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "153350",
+   "name": "Bandhan Nifty Next 50 Index Fund",
+   "amc": "Bandhan Mutual Fund",
+   "category": "Index: Nifty Next 50",
+   "plan": "Direct Plan",
+   "nav": 12.6123,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "154304",
+   "name": "Choice Nifty Next 50 Index Fund",
+   "amc": "Choice Mutual Fund",
+   "category": "Index: Nifty Next 50",
+   "plan": "Direct Plan",
+   "nav": 11.1073,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "154087",
+   "name": "DSP Nifty Next 50 ETF",
+   "amc": "DSP Mutual Fund",
+   "category": "Index: Nifty Next 50",
+   "plan": "ETF",
+   "nav": 71.9147,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "NEXT50ADD"
+   ]
+  },
+  {
+   "code": "146381",
+   "name": "DSP Nifty Next 50 Index Fund",
+   "amc": "DSP Mutual Fund",
+   "category": "Index: Nifty Next 50",
+   "plan": "Direct Plan",
+   "nav": 28.3558,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "154347",
+   "name": "Edelweiss Nifty Next 50 ETF",
+   "amc": "Edelweiss Mutual Fund",
+   "category": "Index: Nifty Next 50",
+   "plan": "ETF",
+   "nav": 71.3547,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "ENEXT50"
+   ]
+  },
+  {
+   "code": "150899",
+   "name": "Edelweiss Nifty Next 50 Index Fund",
+   "amc": "Edelweiss Mutual Fund",
+   "category": "Index: Nifty Next 50",
+   "plan": "Direct Plan",
+   "nav": 16.7294,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "153785",
+   "name": "Groww Nifty Next 50 ETF",
+   "amc": "Groww Mutual Fund",
+   "category": "Index: Nifty Next 50",
+   "plan": "ETF",
+   "nav": 71.8404,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "GROWWNXT50"
+   ]
+  },
+  {
+   "code": "153786",
+   "name": "Groww Nifty Next 50 Index Fund",
+   "amc": "Groww Mutual Fund",
+   "category": "Index: Nifty Next 50",
+   "plan": "Direct Plan",
+   "nav": 10.5936,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "150477",
+   "name": "HDFC NIFTY NEXT 50 ETF",
+   "amc": "HDFC Mutual Fund",
+   "category": "Index: Nifty Next 50",
+   "plan": "ETF",
+   "nav": 73.0768,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "HDFCNEXT50"
+   ]
+  },
+  {
+   "code": "149288",
+   "name": "HDFC NIFTY Next 50 index Fund",
+   "amc": "HDFC Mutual Fund",
+   "category": "Index: Nifty Next 50",
+   "plan": "Direct Plan",
+   "nav": 16.9052,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "151160",
+   "name": "HSBC NIFTY NEXT 50 Index Fund",
+   "amc": "HSBC Mutual Fund",
+   "category": "Index: Nifty Next 50",
+   "plan": "Direct Plan",
+   "nav": 31.3602,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "144587",
+   "name": "ICICI Prudential Nifty Next 50 ETF",
+   "amc": "ICICI Prudential Mutual Fund",
+   "category": "Index: Nifty Next 50",
+   "plan": "ETF",
+   "nav": 75.4729,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "NEXT50IETF",
+    "ICICINXT50"
+   ]
+  },
+  {
+   "code": "120684",
+   "name": "ICICI Prudential Nifty Next 50 Index Fund",
+   "amc": "ICICI Prudential Mutual Fund",
+   "category": "Index: Nifty Next 50",
+   "plan": "Direct Plan",
+   "nav": 66.4601,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "153789",
+   "name": "JioBlackRock Nifty Next 50 Index Fund",
+   "amc": "Jio BlackRock Mutual Fund",
+   "category": "Index: Nifty Next 50",
+   "plan": "Direct Plan",
+   "nav": 10.666,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "154101",
+   "name": "Kotak Nifty Next 50 ETF",
+   "amc": "Kotak Mahindra Mutual Fund",
+   "category": "Index: Nifty Next 50",
+   "plan": "ETF",
+   "nav": 72.052,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "NEXT50ETF"
+   ]
+  },
+  {
+   "code": "148745",
+   "name": "Kotak Nifty Next 50 Index Fund",
+   "amc": "Kotak Mahindra Mutual Fund",
+   "category": "Index: Nifty Next 50",
+   "plan": "Direct Plan",
+   "nav": 20.9692,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "151937",
+   "name": "LIC MF Nifty Next 50 Index Fund",
+   "amc": "LIC Mutual Fund",
+   "category": "Index: Nifty Next 50",
+   "plan": "Direct Plan",
+   "nav": 58.6936,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "147906",
+   "name": "Mirae Asset Nifty Next 50 ETF",
+   "amc": "Mirae Asset Mutual Fund",
+   "category": "Index: Nifty Next 50",
+   "plan": "ETF",
+   "nav": 738.6591,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "NEXT50",
+    "MANXT50"
+   ]
+  },
+  {
+   "code": "153535",
+   "name": "Motilal Oswal Nifty Next 50 ETF",
+   "amc": "Motilal Oswal Mutual Fund",
+   "category": "Index: Nifty Next 50",
+   "plan": "ETF",
+   "nav": 71.3604,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "MONEXT50"
+   ]
+  },
+  {
+   "code": "147796",
+   "name": "Motilal Oswal Nifty Next 50 Index Fund",
+   "amc": "Motilal Oswal Mutual Fund",
+   "category": "Index: Nifty Next 50",
+   "plan": "Direct Plan",
+   "nav": 25.6865,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "149447",
+   "name": "Navi Nifty Next 50 Index Fund",
+   "amc": "Navi Mutual Fund",
+   "category": "Index: Nifty Next 50",
+   "plan": "Direct Plan",
+   "nav": 17.051,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "140085",
+   "name": "Nippon India ETF Nifty Next 50 Junior BeES",
+   "amc": "Nippon India Mutual Fund",
+   "category": "Index: Nifty Next 50",
+   "plan": "ETF",
+   "nav": 773.3397,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "JUNIORBEES"
+   ]
+  },
+  {
+   "code": "134013",
+   "name": "SBI Nifty Next 50 ETF",
+   "amc": "SBI Mutual Fund",
+   "category": "Index: Nifty Next 50",
+   "plan": "ETF",
+   "nav": 766.8671,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "SBINEXT50",
+    "SETFNN50"
+   ]
+  },
+  {
+   "code": "148945",
+   "name": "SBI Nifty Next 50 Index Fund",
+   "amc": "SBI Mutual Fund",
+   "category": "Index: Nifty Next 50",
+   "plan": "Direct Plan",
+   "nav": 19.8393,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "153858",
+   "name": "Tata Nifty Next 50 Index Fund",
+   "amc": "Tata Mutual Fund",
+   "category": "Index: Nifty Next 50",
+   "plan": "Direct Plan",
+   "nav": 10.5342,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "141665",
+   "name": "UTI - Nifty Next 50 Exchange Traded Fund",
+   "amc": "UTI Mutual Fund",
+   "category": "Index: Nifty Next 50",
+   "plan": "ETF",
+   "nav": 77.2654,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "NEXT50BETA",
+    "UTINEXT50"
+   ]
+  },
+  {
+   "code": "143341",
+   "name": "UTI - Nifty Next 50 Index Fund",
+   "amc": "UTI Mutual Fund",
+   "category": "Index: Nifty Next 50",
+   "plan": "Direct Plan",
+   "nav": 26.5584,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "154935",
+   "name": "quant Nifty Next 50 Index Fund",
+   "amc": "quant Mutual Fund",
+   "category": "Index: Nifty Next 50",
+   "plan": "Direct Plan",
+   "nav": 9.6431,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "152264",
+   "name": "BANDHAN Nifty Smallcap 250 Index Fund",
+   "amc": "Bandhan Mutual Fund",
+   "category": "Index: Nifty Smallcap 250",
+   "plan": "Direct Plan",
+   "nav": 12.8002,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "154024",
+   "name": "DSP Nifty Smallcap 250 ETF",
+   "amc": "DSP Mutual Fund",
+   "category": "Index: Nifty Smallcap 250",
+   "plan": "ETF",
+   "nav": 17.7758,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "SMALLADD"
+   ]
+  },
+  {
+   "code": "154018",
+   "name": "DSP Nifty Smallcap 250 Index Fund",
+   "amc": "DSP Mutual Fund",
+   "category": "Index: Nifty Smallcap 250",
+   "plan": "Direct Plan",
+   "nav": 10.8427,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "150892",
+   "name": "Edelweiss Nifty Smallcap 250 Index Fund",
+   "amc": "Edelweiss Mutual Fund",
+   "category": "Index: Nifty Smallcap 250",
+   "plan": "Direct Plan",
+   "nav": 18.4271,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "153923",
+   "name": "Groww Nifty Smallcap 250 ETF",
+   "amc": "Groww Mutual Fund",
+   "category": "Index: Nifty Smallcap 250",
+   "plan": "ETF",
+   "nav": 10.2088,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "GROWWSC250"
+   ]
+  },
+  {
+   "code": "152431",
+   "name": "Groww Nifty Smallcap 250 Index Fund",
+   "amc": "Groww Mutual Fund",
+   "category": "Index: Nifty Smallcap 250",
+   "plan": "Direct Plan",
+   "nav": 11.7863,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "151375",
+   "name": "HDFC NIFTY Smallcap 250 ETF",
+   "amc": "HDFC Mutual Fund",
+   "category": "Index: Nifty Smallcap 250",
+   "plan": "ETF",
+   "nav": 177.7657,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "HDFCSML250"
+   ]
+  },
+  {
+   "code": "151727",
+   "name": "HDFC NIFTY Smallcap 250 Index Fund",
+   "amc": "HDFC Mutual Fund",
+   "category": "Index: Nifty Smallcap 250",
+   "plan": "Direct Plan",
+   "nav": 19.22,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "154404",
+   "name": "ICICI Prudential Nifty Smallcap 250 ETF",
+   "amc": "ICICI Prudential Mutual Fund",
+   "category": "Index: Nifty Smallcap 250",
+   "plan": "ETF",
+   "nav": 17.6815,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "SMALLIETF"
+   ]
+  },
+  {
+   "code": "149283",
+   "name": "ICICI Prudential Nifty Smallcap 250 Index Fund",
+   "amc": "ICICI Prudential Mutual Fund",
+   "category": "Index: Nifty Smallcap 250",
+   "plan": "Direct Plan",
+   "nav": 18.0944,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "153790",
+   "name": "JioBlackRock Nifty Smallcap 250 Index Fund",
+   "amc": "Jio BlackRock Mutual Fund",
+   "category": "Index: Nifty Smallcap 250",
+   "plan": "Direct Plan",
+   "nav": 10.4573,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "153223",
+   "name": "Kotak Nifty SmallCap 250 Index Fund",
+   "amc": "Kotak Mahindra Mutual Fund",
+   "category": "Index: Nifty Smallcap 250",
+   "plan": "Direct Plan",
+   "nav": 11.463,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "153946",
+   "name": "Mirae Asset Nifty Smallcap 250 ETF",
+   "amc": "Mirae Asset Mutual Fund",
+   "category": "Index: Nifty Smallcap 250",
+   "plan": "ETF",
+   "nav": 17.7099,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "SMALL250"
+   ]
+  },
+  {
+   "code": "152546",
+   "name": "Motilal Oswal Nifty Smallcap 250 ETF",
+   "amc": "Motilal Oswal Mutual Fund",
+   "category": "Index: Nifty Smallcap 250",
+   "plan": "ETF",
+   "nav": 17.7312,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "MOSMALL250"
+   ]
+  },
+  {
+   "code": "147623",
+   "name": "Motilal Oswal Nifty Smallcap 250 Index Fund",
+   "amc": "Motilal Oswal Mutual Fund",
+   "category": "Index: Nifty Smallcap 250",
+   "plan": "Direct Plan",
+   "nav": 39.5734,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "148519",
+   "name": "Nippon India Nifty Smallcap 250 Index Fund",
+   "amc": "Nippon India Mutual Fund",
+   "category": "Index: Nifty Smallcap 250",
+   "plan": "Direct Plan",
+   "nav": 35.0105,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "154353",
+   "name": "SBI Nifty Smallcap 250 ETF",
+   "amc": "SBI Mutual Fund",
+   "category": "Index: Nifty Smallcap 250",
+   "plan": "ETF",
+   "nav": 17.6502,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "SBISMLETF"
+   ]
+  },
+  {
+   "code": "150677",
+   "name": "SBI Nifty Smallcap 250 Index Fund",
+   "amc": "SBI Mutual Fund",
+   "category": "Index: Nifty Smallcap 250",
+   "plan": "Direct Plan",
+   "nav": 19.2368,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "139581",
+   "name": "Aditya Birla Sun Life BSE Sensex ETF",
+   "amc": "Aditya Birla Sun Life Mutual Fund",
+   "category": "Index: Sensex",
+   "plan": "ETF",
+   "nav": 82.9987,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "BSLSENETFG"
+   ]
+  },
+  {
+   "code": "151585",
+   "name": "Axis BSE Sensex ETF",
+   "amc": "Axis Mutual Fund",
+   "category": "Index: Sensex",
+   "plan": "ETF",
+   "nav": 85.3919,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "SENSEXAXIS"
+   ]
+  },
+  {
+   "code": "152422",
+   "name": "Axis BSE Sensex Index Fund",
+   "amc": "Axis Mutual Fund",
+   "category": "Index: Sensex",
+   "plan": "Direct Plan",
+   "nav": 11.5781,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "139840",
+   "name": "BANDHAN BSE Sensex ETF",
+   "amc": "Bandhan Mutual Fund",
+   "category": "Index: Sensex",
+   "plan": "ETF",
+   "nav": 894.8753,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "151886",
+   "name": "DSP BSE Sensex ETF",
+   "amc": "DSP Mutual Fund",
+   "category": "Index: Sensex",
+   "plan": "ETF",
+   "nav": 84.9174,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "SENSEXADD"
+   ]
+  },
+  {
+   "code": "153947",
+   "name": "Edelweiss BSE Sensex ETF",
+   "amc": "Edelweiss Mutual Fund",
+   "category": "Index: Sensex",
+   "plan": "ETF",
+   "nav": 82.8675,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "ESENSEX"
+   ]
+  },
+  {
+   "code": "135854",
+   "name": "HDFC BSE Sensex ETF",
+   "amc": "HDFC Mutual Fund",
+   "category": "Index: Sensex",
+   "plan": "ETF",
+   "nav": 93.3719,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "HDFCSENSEX"
+   ]
+  },
+  {
+   "code": "119065",
+   "name": "HDFC BSE Sensex Index Fund",
+   "amc": "HDFC Mutual Fund",
+   "category": "Index: Sensex",
+   "plan": "Direct Plan",
+   "nav": 786.7761,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "101705",
+   "name": "ICICI Prudential BSE Sensex ETF",
+   "amc": "ICICI Prudential Mutual Fund",
+   "category": "Index: Sensex",
+   "plan": "ETF",
+   "nav": 946.3542,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "SENSEXIETF"
+   ]
+  },
+  {
+   "code": "141841",
+   "name": "ICICI Prudential BSE Sensex Index Fund",
+   "amc": "ICICI Prudential Mutual Fund",
+   "category": "Index: Sensex",
+   "plan": "Direct Plan",
+   "nav": 27.4595,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "154537",
+   "name": "Invesco India BSE Sensex ETF",
+   "amc": "Invesco Mutual Fund",
+   "category": "Index: Sensex",
+   "plan": "ETF",
+   "nav": 82.2457,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "IVZSENSEX"
+   ]
+  },
+  {
+   "code": "154340",
+   "name": "Invesco India BSE Sensex Index Fund",
+   "amc": "Invesco Mutual Fund",
+   "category": "Index: Sensex",
+   "plan": "Direct Plan",
+   "nav": 10.7672,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "109010",
+   "name": "Kotak BSE Sensex ETF",
+   "amc": "Kotak Mahindra Mutual Fund",
+   "category": "Index: Sensex",
+   "plan": "ETF",
+   "nav": 90.2316,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "153286",
+   "name": "Kotak BSE Sensex Index Fund",
+   "amc": "Kotak Mahindra Mutual Fund",
+   "category": "Index: Sensex",
+   "plan": "Direct Plan",
+   "nav": 10.981,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "135672",
+   "name": "LIC MF BSE Sensex ETF",
+   "amc": "LIC Mutual Fund",
+   "category": "Index: Sensex",
+   "plan": "ETF",
+   "nav": 929.6723,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "LICNETFSEN"
+   ]
+  },
+  {
+   "code": "120308",
+   "name": "LIC MF BSE Sensex Index Fund",
+   "amc": "LIC Mutual Fund",
+   "category": "Index: Sensex",
+   "plan": "Direct Plan",
+   "nav": 165.7124,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "152097",
+   "name": "Mirae Asset BSE Sensex ETF",
+   "amc": "Mirae Asset Mutual Fund",
+   "category": "Index: Sensex",
+   "plan": "ETF",
+   "nav": 84.9165,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "SENSEXETF"
+   ]
+  },
+  {
+   "code": "152062",
+   "name": "NAVI BSE SENSEX INDEX FUND",
+   "amc": "Navi Mutual Fund",
+   "category": "Index: Sensex",
+   "plan": "Direct Plan",
+   "nav": 12.8059,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "131331",
+   "name": "Nippon India ETF BSE Sensex",
+   "amc": "Nippon India Mutual Fund",
+   "category": "Index: Sensex",
+   "plan": "ETF",
+   "nav": 946.1655,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "118791",
+   "name": "Nippon India Index Fund - BSE Sensex Plan",
+   "amc": "Nippon India Mutual Fund",
+   "category": "Index: Sensex",
+   "plan": "Direct Plan",
+   "nav": 44.729,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "121109",
+   "name": "SBI BSE SENSEX ETF",
+   "amc": "SBI Mutual Fund",
+   "category": "Index: Sensex",
+   "plan": "ETF",
+   "nav": 917.2388,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "151769",
+   "name": "SBI BSE Sensex Index Fund",
+   "amc": "SBI Mutual Fund",
+   "category": "Index: Sensex",
+   "plan": "Direct Plan",
+   "nav": 13.5672,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "119287",
+   "name": "Tata BSE Sensex Index Fund",
+   "amc": "Tata Mutual Fund",
+   "category": "Index: Sensex",
+   "plan": "Direct Plan",
+   "nav": 220.1855,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "135321",
+   "name": "UTI BSE Sensex ETF",
+   "amc": "UTI Mutual Fund",
+   "category": "Index: Sensex",
+   "plan": "ETF",
+   "nav": 911.8674,
+   "date": "01-Jan-2027",
+   "aum": null,
+   "tickers": [
+    "SENSEXBETA",
+    "UTISENSETF"
+   ]
+  },
+  {
+   "code": "149803",
+   "name": "UTI BSE Sensex Index Fund",
+   "amc": "UTI Mutual Fund",
+   "category": "Index: Sensex",
+   "plan": "Direct Plan",
+   "nav": 14.8652,
+   "date": "01-Jan-2027",
+   "aum": null
+  },
+  {
+   "code": "153932",
+   "name": "Zerodha CASE BSE SENSEX Index Fund",
+   "amc": "Zerodha CASE Mutual Fund",
+   "category": "Index: Sensex",
+   "plan": "Direct Plan",
+   "nav": 9.9125,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2258,8 +3961,8 @@
    "amc": "Abakkus Mutual Fund",
    "category": "Large & Mid cap",
    "plan": "Direct Plan",
-   "nav": 10.128,
-   "date": "31-Dec-2026",
+   "nav": 10.155,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2268,8 +3971,8 @@
    "amc": "Aditya Birla Sun Life Mutual Fund",
    "category": "Large & Mid cap",
    "plan": "Direct Plan",
-   "nav": 1087.39,
-   "date": "31-Dec-2026",
+   "nav": 1085.84,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2278,8 +3981,8 @@
    "amc": "Axis Mutual Fund",
    "category": "Large & Mid cap",
    "plan": "Direct Plan",
-   "nav": 40.66,
-   "date": "31-Dec-2026",
+   "nav": 40.62,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2288,8 +3991,8 @@
    "amc": "Bank of India Mutual Fund",
    "category": "Large & Mid cap",
    "plan": "Direct Plan",
-   "nav": 110.52,
-   "date": "31-Dec-2026",
+   "nav": 110.22,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2298,8 +4001,8 @@
    "amc": "Bajaj Finserv Mutual Fund",
    "category": "Large & Mid cap",
    "plan": "Direct Plan",
-   "nav": 13.331,
-   "date": "31-Dec-2026",
+   "nav": 13.336,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2308,8 +4011,8 @@
    "amc": "Bandhan Mutual Fund",
    "category": "Large & Mid cap",
    "plan": "Direct Plan",
-   "nav": 169.608,
-   "date": "31-Dec-2026",
+   "nav": 169.314,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2318,8 +4021,8 @@
    "amc": "Baroda BNP Paribas Mutual Fund",
    "category": "Large & Mid cap",
    "plan": "Direct Plan",
-   "nav": 30.7591,
-   "date": "31-Dec-2026",
+   "nav": 30.7415,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2328,8 +4031,8 @@
    "amc": "Canara Robeco Mutual Fund",
    "category": "Large & Mid cap",
    "plan": "Direct Plan",
-   "nav": 310.24,
-   "date": "31-Dec-2026",
+   "nav": 309.71,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2338,8 +4041,8 @@
    "amc": "Choice Mutual Fund",
    "category": "Large & Mid cap",
    "plan": "Direct Plan",
-   "nav": 10.5698,
-   "date": "31-Dec-2026",
+   "nav": 10.5411,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2348,8 +4051,8 @@
    "amc": "DSP Mutual Fund",
    "category": "Large & Mid cap",
    "plan": "Direct Plan",
-   "nav": 714.934,
-   "date": "31-Dec-2026",
+   "nav": 712.834,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2358,8 +4061,8 @@
    "amc": "Edelweiss Mutual Fund",
    "category": "Large & Mid cap",
    "plan": "Direct Plan",
-   "nav": 109.836,
-   "date": "31-Dec-2026",
+   "nav": 109.772,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2368,8 +4071,8 @@
    "amc": "Franklin Templeton Mutual Fund",
    "category": "Large & Mid cap",
    "plan": "Direct Plan",
-   "nav": 216.6301,
-   "date": "31-Dec-2026",
+   "nav": 216.2659,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2378,8 +4081,8 @@
    "amc": "HDFC Mutual Fund",
    "category": "Large & Mid cap",
    "plan": "Direct Plan",
-   "nav": 373.274,
-   "date": "31-Dec-2026",
+   "nav": 372.66,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2388,8 +4091,8 @@
    "amc": "HSBC Mutual Fund",
    "category": "Large & Mid cap",
    "plan": "Direct Plan",
-   "nav": 34.6653,
-   "date": "31-Dec-2026",
+   "nav": 34.7369,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2398,8 +4101,8 @@
    "amc": "Helios Mutual Fund",
    "category": "Large & Mid cap",
    "plan": "Direct Plan",
-   "nav": 12.26,
-   "date": "31-Dec-2026",
+   "nav": 12.23,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2408,8 +4111,8 @@
    "amc": "ICICI Prudential Mutual Fund",
    "category": "Large & Mid cap",
    "plan": "Direct Plan",
-   "nav": 1117.31,
-   "date": "31-Dec-2026",
+   "nav": 1112.87,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2418,8 +4121,8 @@
    "amc": "ITI Mutual Fund",
    "category": "Large & Mid cap",
    "plan": "Direct Plan",
-   "nav": 10.6236,
-   "date": "31-Dec-2026",
+   "nav": 10.6325,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2428,8 +4131,8 @@
    "amc": "Invesco Mutual Fund",
    "category": "Large & Mid cap",
    "plan": "Direct Plan",
-   "nav": 147.09,
-   "date": "31-Dec-2026",
+   "nav": 146.51,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2438,8 +4141,8 @@
    "amc": "JM Financial Mutual Fund",
    "category": "Large & Mid cap",
    "plan": "Direct Plan",
-   "nav": 11.3224,
-   "date": "31-Dec-2026",
+   "nav": 11.3183,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2448,8 +4151,8 @@
    "amc": "Kotak Mahindra Mutual Fund",
    "category": "Large & Mid cap",
    "plan": "Direct Plan",
-   "nav": 417.903,
-   "date": "31-Dec-2026",
+   "nav": 417.487,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2458,8 +4161,8 @@
    "amc": "LIC Mutual Fund",
    "category": "Large & Mid cap",
    "plan": "Direct Plan",
-   "nav": 46.2387,
-   "date": "31-Dec-2026",
+   "nav": 46.3428,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2468,8 +4171,8 @@
    "amc": "Mahindra Manulife Mutual Fund",
    "category": "Large & Mid cap",
    "plan": "Direct Plan",
-   "nav": 33.0923,
-   "date": "31-Dec-2026",
+   "nav": 33.078,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2478,8 +4181,8 @@
    "amc": "Mirae Asset Mutual Fund",
    "category": "Large & Mid cap",
    "plan": "Direct Plan",
-   "nav": 181.742,
-   "date": "31-Dec-2026",
+   "nav": 181.288,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2488,8 +4191,8 @@
    "amc": "Motilal Oswal Mutual Fund",
    "category": "Large & Mid cap",
    "plan": "Direct Plan",
-   "nav": 40.9512,
-   "date": "31-Dec-2026",
+   "nav": 41.0559,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2498,8 +4201,8 @@
    "amc": "Navi Mutual Fund",
    "category": "Large & Mid cap",
    "plan": "Direct Plan",
-   "nav": 45.1025,
-   "date": "31-Dec-2026",
+   "nav": 45.0771,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2508,8 +4211,8 @@
    "amc": "Nippon India Mutual Fund",
    "category": "Large & Mid cap",
    "plan": "Direct Plan",
-   "nav": 1621.2601,
-   "date": "31-Dec-2026",
+   "nav": 1619.8554,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2518,8 +4221,8 @@
    "amc": "PGIM India Mutual Fund",
    "category": "Large & Mid cap",
    "plan": "Direct Plan",
-   "nav": 13.74,
-   "date": "31-Dec-2026",
+   "nav": 13.7,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2528,8 +4231,8 @@
    "amc": "quant Mutual Fund",
    "category": "Large & Mid cap",
    "plan": "Direct Plan",
-   "nav": 135.2516,
-   "date": "31-Dec-2026",
+   "nav": 135.1085,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2538,8 +4241,8 @@
    "amc": "SBI Mutual Fund",
    "category": "Large & Mid cap",
    "plan": "Direct Plan",
-   "nav": 694.6752,
-   "date": "31-Dec-2026",
+   "nav": 692.2026,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2549,7 +4252,7 @@
    "category": "Large & Mid cap",
    "plan": "Direct Plan",
    "nav": 9.99,
-   "date": "31-Dec-2026",
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2558,8 +4261,8 @@
    "amc": "",
    "category": "Large & Mid cap",
    "plan": "Direct Plan",
-   "nav": 10.0068,
-   "date": "31-Dec-2026",
+   "nav": 10.014,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2568,8 +4271,8 @@
    "amc": "Sundaram Mutual Fund",
    "category": "Large & Mid cap",
    "plan": "Direct Plan",
-   "nav": 101.7248,
-   "date": "31-Dec-2026",
+   "nav": 101.7801,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2579,7 +4282,7 @@
    "category": "Large & Mid cap",
    "plan": "Direct Plan",
    "nav": 10.74,
-   "date": "31-Dec-2026",
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2588,8 +4291,8 @@
    "amc": "Tata Mutual Fund",
    "category": "Large & Mid cap",
    "plan": "Direct Plan",
-   "nav": 547.1602,
-   "date": "31-Dec-2026",
+   "nav": 547.6093,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2598,8 +4301,8 @@
    "amc": "The Wealth Company Mutual Fund",
    "category": "Large & Mid cap",
    "plan": "Direct Plan",
-   "nav": 10.3869,
-   "date": "31-Dec-2026",
+   "nav": 10.3697,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2608,8 +4311,8 @@
    "amc": "UTI Mutual Fund",
    "category": "Large & Mid cap",
    "plan": "Direct Plan",
-   "nav": 199.3109,
-   "date": "31-Dec-2026",
+   "nav": 199.219,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2619,7 +4322,7 @@
    "category": "Large & Mid cap",
    "plan": "Direct Plan",
    "nav": 30.87,
-   "date": "31-Dec-2026",
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2628,8 +4331,8 @@
    "amc": "WhiteOak Capital Mutual Fund",
    "category": "Large & Mid cap",
    "plan": "Direct Plan",
-   "nav": 15.115,
-   "date": "31-Dec-2026",
+   "nav": 15.138,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2638,8 +4341,8 @@
    "amc": "Aditya Birla Sun Life Mutual Fund",
    "category": "Large cap",
    "plan": "Direct Plan",
-   "nav": 601.5,
-   "date": "31-Dec-2026",
+   "nav": 601.3,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2648,8 +4351,8 @@
    "amc": "Axis Mutual Fund",
    "category": "Large cap",
    "plan": "Direct Plan",
-   "nav": 74.95,
-   "date": "31-Dec-2026",
+   "nav": 74.86,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2658,8 +4361,8 @@
    "amc": "Bajaj Finserv Mutual Fund",
    "category": "Large cap",
    "plan": "Direct Plan",
-   "nav": 10.847,
-   "date": "31-Dec-2026",
+   "nav": 10.822,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2668,8 +4371,8 @@
    "amc": "Bandhan Mutual Fund",
    "category": "Large cap",
    "plan": "Direct Plan",
-   "nav": 97.664,
-   "date": "31-Dec-2026",
+   "nav": 97.605,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2679,7 +4382,7 @@
    "category": "Large cap",
    "plan": "Direct Plan",
    "nav": 18.54,
-   "date": "31-Dec-2026",
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2688,8 +4391,8 @@
    "amc": "Baroda BNP Paribas Mutual Fund",
    "category": "Large cap",
    "plan": "Direct Plan",
-   "nav": 272.5335,
-   "date": "31-Dec-2026",
+   "nav": 272.1731,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2698,8 +4401,8 @@
    "amc": "Canara Robeco Mutual Fund",
    "category": "Large cap",
    "plan": "Direct Plan",
-   "nav": 76.48,
-   "date": "31-Dec-2026",
+   "nav": 76.36,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2708,8 +4411,8 @@
    "amc": "DSP Mutual Fund",
    "category": "Large cap",
    "plan": "Direct Plan",
-   "nav": 528.118,
-   "date": "31-Dec-2026",
+   "nav": 526.151,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2718,8 +4421,8 @@
    "amc": "Edelweiss Mutual Fund",
    "category": "Large cap",
    "plan": "Direct Plan",
-   "nav": 103.01,
-   "date": "31-Dec-2026",
+   "nav": 102.91,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2728,8 +4431,8 @@
    "amc": "Franklin Templeton Mutual Fund",
    "category": "Large cap",
    "plan": "Direct Plan",
-   "nav": 1211.3169,
-   "date": "31-Dec-2026",
+   "nav": 1207.7045,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2738,8 +4441,8 @@
    "amc": "Groww Mutual Fund",
    "category": "Large cap",
    "plan": "Direct Plan",
-   "nav": 55.08,
-   "date": "31-Dec-2026",
+   "nav": 55.02,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2748,8 +4451,8 @@
    "amc": "HDFC Mutual Fund",
    "category": "Large cap",
    "plan": "Direct Plan",
-   "nav": 1275.263,
-   "date": "31-Dec-2026",
+   "nav": 1273.317,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2758,8 +4461,8 @@
    "amc": "HSBC Mutual Fund",
    "category": "Large cap",
    "plan": "Direct Plan",
-   "nav": 559.7581,
-   "date": "31-Dec-2026",
+   "nav": 558.3892,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2768,8 +4471,8 @@
    "amc": "ICICI Prudential Mutual Fund",
    "category": "Large cap",
    "plan": "Direct Plan",
-   "nav": 123.6,
-   "date": "31-Dec-2026",
+   "nav": 123.41,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2778,8 +4481,8 @@
    "amc": "ITI Mutual Fund",
    "category": "Large cap",
    "plan": "Direct Plan",
-   "nav": 20.4958,
-   "date": "31-Dec-2026",
+   "nav": 20.4711,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2788,8 +4491,8 @@
    "amc": "Invesco Mutual Fund",
    "category": "Large cap",
    "plan": "Direct Plan",
-   "nav": 93.59,
-   "date": "31-Dec-2026",
+   "nav": 93.4,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2798,8 +4501,8 @@
    "amc": "JM Financial Mutual Fund",
    "category": "Large cap",
    "plan": "Direct Plan",
-   "nav": 185.2328,
-   "date": "31-Dec-2026",
+   "nav": 184.8762,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2808,8 +4511,8 @@
    "amc": "Jio BlackRock Mutual Fund",
    "category": "Large cap",
    "plan": "Direct Plan",
-   "nav": 10.1905,
-   "date": "31-Dec-2026",
+   "nav": 10.1521,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2818,8 +4521,8 @@
    "amc": "Kotak Mahindra Mutual Fund",
    "category": "Large cap",
    "plan": "Direct Plan",
-   "nav": 683.438,
-   "date": "31-Dec-2026",
+   "nav": 682.141,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2828,8 +4531,8 @@
    "amc": "LIC Mutual Fund",
    "category": "Large cap",
    "plan": "Direct Plan",
-   "nav": 65.6415,
-   "date": "31-Dec-2026",
+   "nav": 65.8082,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2838,8 +4541,8 @@
    "amc": "Mahindra Manulife Mutual Fund",
    "category": "Large cap",
    "plan": "Direct Plan",
-   "nav": 26.5358,
-   "date": "31-Dec-2026",
+   "nav": 26.5392,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2848,8 +4551,8 @@
    "amc": "Mirae Asset Mutual Fund",
    "category": "Large cap",
    "plan": "Direct Plan",
-   "nav": 133.776,
-   "date": "31-Dec-2026",
+   "nav": 133.705,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2858,8 +4561,8 @@
    "amc": "Motilal Oswal Mutual Fund",
    "category": "Large cap",
    "plan": "Unspecified",
-   "nav": 14.8752,
-   "date": "31-Dec-2026",
+   "nav": 14.8684,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2868,8 +4571,8 @@
    "amc": "Nippon India Mutual Fund",
    "category": "Large cap",
    "plan": "Direct Plan",
-   "nav": 106.1664,
-   "date": "31-Dec-2026",
+   "nav": 105.9617,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2878,8 +4581,8 @@
    "amc": "PGIM India Mutual Fund",
    "category": "Large cap",
    "plan": "Direct Plan",
-   "nav": 426.39,
-   "date": "31-Dec-2026",
+   "nav": 425.69,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2888,8 +4591,8 @@
    "amc": "PPFAS Mutual Fund",
    "category": "Large cap",
    "plan": "Direct Plan",
-   "nav": 10.0404,
-   "date": "31-Dec-2026",
+   "nav": 10.0247,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2898,8 +4601,8 @@
    "amc": "SBI Mutual Fund",
    "category": "Large cap",
    "plan": "Direct Plan",
-   "nav": 107.8457,
-   "date": "31-Dec-2026",
+   "nav": 107.6121,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2908,8 +4611,8 @@
    "amc": "Samco Mutual Fund",
    "category": "Large cap",
    "plan": "Direct Plan",
-   "nav": 9.75,
-   "date": "31-Dec-2026",
+   "nav": 9.73,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2918,8 +4621,8 @@
    "amc": "Sundaram Mutual Fund",
    "category": "Large cap",
    "plan": "Direct Plan",
-   "nav": 24.048,
-   "date": "31-Dec-2026",
+   "nav": 23.9621,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2928,8 +4631,8 @@
    "amc": "Tata Mutual Fund",
    "category": "Large cap",
    "plan": "Direct Plan",
-   "nav": 615.7442,
-   "date": "31-Dec-2026",
+   "nav": 614.6114,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2938,8 +4641,8 @@
    "amc": "Taurus Mutual Fund",
    "category": "Large cap",
    "plan": "Direct Plan",
-   "nav": 193.44,
-   "date": "31-Dec-2026",
+   "nav": 193.64,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2948,8 +4651,8 @@
    "amc": "UTI Mutual Fund",
    "category": "Large cap",
    "plan": "Direct Plan",
-   "nav": 309.4066,
-   "date": "31-Dec-2026",
+   "nav": 308.8954,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2958,8 +4661,8 @@
    "amc": "Union Mutual Fund",
    "category": "Large cap",
    "plan": "Direct Plan",
-   "nav": 26.12,
-   "date": "31-Dec-2026",
+   "nav": 26.09,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2968,8 +4671,8 @@
    "amc": "WhiteOak Capital Mutual Fund",
    "category": "Large cap",
    "plan": "Direct Plan",
-   "nav": 16.853,
-   "date": "31-Dec-2026",
+   "nav": 16.875,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2978,8 +4681,8 @@
    "amc": "quant Mutual Fund",
    "category": "Large cap",
    "plan": "Direct Plan",
-   "nav": 16.288,
-   "date": "31-Dec-2026",
+   "nav": 16.3191,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2988,8 +4691,8 @@
    "amc": "Aditya Birla Sun Life Mutual Fund",
    "category": "Mid cap",
    "plan": "Direct Plan",
-   "nav": 940.32,
-   "date": "31-Dec-2026",
+   "nav": 938.59,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -2998,8 +4701,8 @@
    "amc": "Axis Mutual Fund",
    "category": "Mid cap",
    "plan": "Direct Plan",
-   "nav": 148.51,
-   "date": "31-Dec-2026",
+   "nav": 148.5,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3008,8 +4711,8 @@
    "amc": "Bandhan Mutual Fund",
    "category": "Mid cap",
    "plan": "Direct Plan",
-   "nav": 20.987,
-   "date": "31-Dec-2026",
+   "nav": 20.967,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3018,8 +4721,8 @@
    "amc": "Bank of India Mutual Fund",
    "category": "Mid cap",
    "plan": "Direct Plan",
-   "nav": 10.58,
-   "date": "31-Dec-2026",
+   "nav": 10.59,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3028,8 +4731,8 @@
    "amc": "Baroda BNP Paribas Mutual Fund",
    "category": "Mid cap",
    "plan": "Direct Plan",
-   "nav": 131.5,
-   "date": "31-Dec-2026",
+   "nav": 131.2882,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3038,8 +4741,8 @@
    "amc": "Canara Robeco Mutual Fund",
    "category": "Mid cap",
    "plan": "Direct Plan",
-   "nav": 19.84,
-   "date": "31-Dec-2026",
+   "nav": 19.82,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3048,8 +4751,8 @@
    "amc": "DSP Mutual Fund",
    "category": "Mid cap",
    "plan": "Direct Plan",
-   "nav": 169.444,
-   "date": "31-Dec-2026",
+   "nav": 169.278,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3058,8 +4761,8 @@
    "amc": "Edelweiss Mutual Fund",
    "category": "Mid cap",
    "plan": "Direct Plan",
-   "nav": 126.897,
-   "date": "31-Dec-2026",
+   "nav": 126.848,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3068,8 +4771,8 @@
    "amc": "Franklin Templeton Mutual Fund",
    "category": "Mid cap",
    "plan": "Direct Plan",
-   "nav": 3144.9694,
-   "date": "31-Dec-2026",
+   "nav": 3151.2164,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3078,8 +4781,8 @@
    "amc": "HDFC Mutual Fund",
    "category": "Mid cap",
    "plan": "Direct Plan",
-   "nav": 231.087,
-   "date": "31-Dec-2026",
+   "nav": 230.486,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3088,8 +4791,8 @@
    "amc": "HSBC Mutual Fund",
    "category": "Mid cap",
    "plan": "Direct Plan",
-   "nav": 547.8574,
-   "date": "31-Dec-2026",
+   "nav": 549.8037,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3098,8 +4801,8 @@
    "amc": "Helios Mutual Fund",
    "category": "Mid cap",
    "plan": "Direct Plan",
-   "nav": 14.71,
-   "date": "31-Dec-2026",
+   "nav": 14.72,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3108,8 +4811,8 @@
    "amc": "ICICI Prudential Mutual Fund",
    "category": "Mid cap",
    "plan": "Direct Plan",
-   "nav": 372.93,
-   "date": "31-Dec-2026",
+   "nav": 372.86,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3118,8 +4821,8 @@
    "amc": "ITI Mutual Fund",
    "category": "Mid cap",
    "plan": "Direct Plan",
-   "nav": 24.8899,
-   "date": "31-Dec-2026",
+   "nav": 24.8691,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3128,8 +4831,8 @@
    "amc": "Invesco Mutual Fund",
    "category": "Mid cap",
    "plan": "Direct Plan",
-   "nav": 262.75,
-   "date": "31-Dec-2026",
+   "nav": 261.91,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3138,8 +4841,8 @@
    "amc": "JM Financial Mutual Fund",
    "category": "Mid cap",
    "plan": "Direct Plan",
-   "nav": 22.8823,
-   "date": "31-Dec-2026",
+   "nav": 22.8788,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3148,8 +4851,8 @@
    "amc": "Kotak Mahindra Mutual Fund",
    "category": "Mid cap",
    "plan": "Direct Plan",
-   "nav": 163.171,
-   "date": "31-Dec-2026",
+   "nav": 162.735,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3158,8 +4861,8 @@
    "amc": "LIC Mutual Fund",
    "category": "Mid cap",
    "plan": "Direct Plan",
-   "nav": 35.642,
-   "date": "31-Dec-2026",
+   "nav": 35.7938,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3168,8 +4871,8 @@
    "amc": "Mahindra Manulife Mutual Fund",
    "category": "Mid cap",
    "plan": "Direct Plan",
-   "nav": 40.282,
-   "date": "31-Dec-2026",
+   "nav": 40.2517,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3178,8 +4881,8 @@
    "amc": "Mirae Asset Mutual Fund",
    "category": "Mid cap",
    "plan": "Direct Plan",
-   "nav": 42.819,
-   "date": "31-Dec-2026",
+   "nav": 42.672,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3188,8 +4891,8 @@
    "amc": "Motilal Oswal Mutual Fund",
    "category": "Mid cap",
    "plan": "Unspecified",
-   "nav": 49.4757,
-   "date": "31-Dec-2026",
+   "nav": 49.7169,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3198,8 +4901,8 @@
    "amc": "Nippon India Mutual Fund",
    "category": "Mid cap",
    "plan": "Direct Plan",
-   "nav": 4883.6765,
-   "date": "31-Dec-2026",
+   "nav": 4877.8847,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3208,8 +4911,8 @@
    "amc": "PGIM India Mutual Fund",
    "category": "Mid cap",
    "plan": "Direct Plan",
-   "nav": 78.84,
-   "date": "31-Dec-2026",
+   "nav": 78.67,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3218,8 +4921,8 @@
    "amc": "quant Mutual Fund",
    "category": "Mid cap",
    "plan": "Direct Plan",
-   "nav": 236.1205,
-   "date": "31-Dec-2026",
+   "nav": 235.7029,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3228,8 +4931,8 @@
    "amc": "SBI Mutual Fund",
    "category": "Mid cap",
    "plan": "Direct Plan",
-   "nav": 264.4655,
-   "date": "31-Dec-2026",
+   "nav": 264.3513,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3238,8 +4941,8 @@
    "amc": "Samco Mutual Fund",
    "category": "Mid cap",
    "plan": "Direct Plan",
-   "nav": 9.81,
-   "date": "31-Dec-2026",
+   "nav": 9.8,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3248,8 +4951,8 @@
    "amc": "Sundaram Mutual Fund",
    "category": "Mid cap",
    "plan": "Direct Plan",
-   "nav": 1614.0228,
-   "date": "31-Dec-2026",
+   "nav": 1610.65,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3259,7 +4962,7 @@
    "category": "Mid cap",
    "plan": "Direct Plan",
    "nav": 12.52,
-   "date": "31-Dec-2026",
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3268,8 +4971,8 @@
    "amc": "Tata Mutual Fund",
    "category": "Mid cap",
    "plan": "Direct Plan",
-   "nav": 535.7395,
-   "date": "31-Dec-2026",
+   "nav": 535.2409,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3278,8 +4981,8 @@
    "amc": "Taurus Mutual Fund",
    "category": "Mid cap",
    "plan": "Direct Plan",
-   "nav": 133.87,
-   "date": "31-Dec-2026",
+   "nav": 134.07,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3288,8 +4991,8 @@
    "amc": "The Wealth Company Mutual Fund",
    "category": "Mid cap",
    "plan": "Direct Plan",
-   "nav": 9.6226,
-   "date": "31-Dec-2026",
+   "nav": 9.6066,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3298,8 +5001,8 @@
    "amc": "UTI Mutual Fund",
    "category": "Mid cap",
    "plan": "Direct Plan",
-   "nav": 346.1406,
-   "date": "31-Dec-2026",
+   "nav": 345.4366,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3308,8 +5011,8 @@
    "amc": "Union Mutual Fund",
    "category": "Mid cap",
    "plan": "Direct Plan",
-   "nav": 57.63,
-   "date": "31-Dec-2026",
+   "nav": 57.6,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3318,8 +5021,8 @@
    "amc": "WhiteOak Capital Mutual Fund",
    "category": "Mid cap",
    "plan": "Direct Plan",
-   "nav": 23.635,
-   "date": "31-Dec-2026",
+   "nav": 23.668,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3328,8 +5031,8 @@
    "amc": "360 ONE Mutual Fund",
    "category": "Multi asset",
    "plan": "Direct Plan",
-   "nav": 11.5698,
-   "date": "31-Dec-2026",
+   "nav": 11.5807,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3338,8 +5041,8 @@
    "amc": "Aditya Birla Sun Life Mutual Fund",
    "category": "Multi asset",
    "plan": "Direct Plan",
-   "nav": 17.9617,
-   "date": "31-Dec-2026",
+   "nav": 17.9428,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3348,8 +5051,8 @@
    "amc": "AlphaGrep Mutual Fund",
    "category": "Multi asset",
    "plan": "Direct Plan",
-   "nav": 9.9771,
-   "date": "31-Dec-2026",
+   "nav": 9.9798,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3358,8 +5061,8 @@
    "amc": "Axis Mutual Fund",
    "category": "Multi asset",
    "plan": "Direct Plan",
-   "nav": 53.1623,
-   "date": "31-Dec-2026",
+   "nav": 53.1657,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3368,8 +5071,8 @@
    "amc": "Bandhan Mutual Fund",
    "category": "Multi asset",
    "plan": "Direct Plan",
-   "nav": 14.3399,
-   "date": "31-Dec-2026",
+   "nav": 14.3405,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3378,8 +5081,8 @@
    "amc": "Bajaj Finserv Mutual Fund",
    "category": "Multi asset",
    "plan": "Direct Plan",
-   "nav": 12.5801,
-   "date": "31-Dec-2026",
+   "nav": 12.5905,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3388,8 +5091,8 @@
    "amc": "Bank of India Mutual Fund",
    "category": "Multi asset",
    "plan": "Direct Plan",
-   "nav": 12.5705,
-   "date": "31-Dec-2026",
+   "nav": 12.5763,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3398,8 +5101,8 @@
    "amc": "Baroda BNP Paribas Mutual Fund",
    "category": "Multi asset",
    "plan": "Direct Plan",
-   "nav": 16.9476,
-   "date": "31-Dec-2026",
+   "nav": 16.941,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3408,8 +5111,8 @@
    "amc": "Canara Robeco Mutual Fund",
    "category": "Multi asset",
    "plan": "Direct Plan",
-   "nav": 11.65,
-   "date": "31-Dec-2026",
+   "nav": 11.63,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3418,8 +5121,8 @@
    "amc": "Capitalmind Mutual Fund",
    "category": "Multi asset",
    "plan": "Direct Plan",
-   "nav": 9.7267,
-   "date": "31-Dec-2026",
+   "nav": 9.7177,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3438,8 +5141,8 @@
    "amc": "Edelweiss Mutual Fund",
    "category": "Multi asset",
    "plan": "Direct Plan",
-   "nav": 12.8646,
-   "date": "31-Dec-2026",
+   "nav": 12.8571,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3448,8 +5151,8 @@
    "amc": "Franklin Templeton Mutual Fund",
    "category": "Multi asset",
    "plan": "Direct Plan",
-   "nav": 11.0403,
-   "date": "31-Dec-2026",
+   "nav": 11.0287,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3458,8 +5161,8 @@
    "amc": "Groww Mutual Fund",
    "category": "Multi asset",
    "plan": "Direct Plan",
-   "nav": 10.4027,
-   "date": "31-Dec-2026",
+   "nav": 10.3999,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3478,8 +5181,8 @@
    "amc": "HSBC Mutual Fund",
    "category": "Multi asset",
    "plan": "Direct Plan",
-   "nav": 14.6423,
-   "date": "31-Dec-2026",
+   "nav": 14.6738,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3488,8 +5191,8 @@
    "amc": "ICICI Prudential Mutual Fund",
    "category": "Multi asset",
    "plan": "Direct Plan",
-   "nav": 882.449,
-   "date": "31-Dec-2026",
+   "nav": 881.3973,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3498,8 +5201,8 @@
    "amc": "ITI Mutual Fund",
    "category": "Multi asset",
    "plan": "Direct Plan",
-   "nav": 9.9414,
-   "date": "31-Dec-2026",
+   "nav": 9.9539,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3509,7 +5212,7 @@
    "category": "Multi asset",
    "plan": "Direct Plan",
    "nav": 12.53,
-   "date": "31-Dec-2026",
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3518,8 +5221,8 @@
    "amc": "JM Financial Mutual Fund",
    "category": "Multi asset",
    "plan": "Direct Plan",
-   "nav": 9.9546,
-   "date": "31-Dec-2026",
+   "nav": 9.9528,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3528,8 +5231,8 @@
    "amc": "Kotak Mahindra Mutual Fund",
    "category": "Multi asset",
    "plan": "Direct Plan",
-   "nav": 16.074,
-   "date": "31-Dec-2026",
+   "nav": 16.108,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3538,8 +5241,8 @@
    "amc": "LIC Mutual Fund",
    "category": "Multi asset",
    "plan": "Direct Plan",
-   "nav": 12.3511,
-   "date": "31-Dec-2026",
+   "nav": 12.3953,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3548,8 +5251,8 @@
    "amc": "Mahindra Manulife Mutual Fund",
    "category": "Multi asset",
    "plan": "Direct Plan",
-   "nav": 14.4728,
-   "date": "31-Dec-2026",
+   "nav": 14.4621,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3558,8 +5261,8 @@
    "amc": "Mirae Asset Mutual Fund",
    "category": "Multi asset",
    "plan": "Direct Plan",
-   "nav": 14.239,
-   "date": "31-Dec-2026",
+   "nav": 14.242,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3568,8 +5271,8 @@
    "amc": "Nippon India Mutual Fund",
    "category": "Multi asset",
    "plan": "Direct Plan",
-   "nav": 26.5078,
-   "date": "31-Dec-2026",
+   "nav": 26.4734,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3578,8 +5281,8 @@
    "amc": "PGIM India Mutual Fund",
    "category": "Multi asset",
    "plan": "Direct Plan",
-   "nav": 10.51,
-   "date": "31-Dec-2026",
+   "nav": 10.5,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3588,8 +5291,8 @@
    "amc": "quant Mutual Fund",
    "category": "Multi asset",
    "plan": "Direct Plan",
-   "nav": 169.1446,
-   "date": "31-Dec-2026",
+   "nav": 169.3602,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3598,8 +5301,8 @@
    "amc": "Quantum Mutual Fund",
    "category": "Multi asset",
    "plan": "Direct Plan",
-   "nav": 12.25,
-   "date": "31-Dec-2026",
+   "nav": 12.24,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3608,8 +5311,8 @@
    "amc": "SBI Mutual Fund",
    "category": "Multi asset",
    "plan": "Direct Plan",
-   "nav": 73.53,
-   "date": "31-Dec-2026",
+   "nav": 73.3375,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3618,8 +5321,8 @@
    "amc": "Samco Mutual Fund",
    "category": "Multi asset",
    "plan": "Direct Plan",
-   "nav": 12.2,
-   "date": "31-Dec-2026",
+   "nav": 12.19,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3628,8 +5331,8 @@
    "amc": "Shriram Mutual Fund",
    "category": "Multi asset",
    "plan": "Direct Plan",
-   "nav": 13.8988,
-   "date": "31-Dec-2026",
+   "nav": 13.8597,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3638,8 +5341,8 @@
    "amc": "Sundaram Mutual Fund",
    "category": "Multi asset",
    "plan": "Direct Plan",
-   "nav": 13.556,
-   "date": "31-Dec-2026",
+   "nav": 13.5381,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3648,8 +5351,8 @@
    "amc": "Tata Mutual Fund",
    "category": "Multi asset",
    "plan": "Direct Plan",
-   "nav": 27.4594,
-   "date": "31-Dec-2026",
+   "nav": 27.4462,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3658,8 +5361,8 @@
    "amc": "The Wealth Company Mutual Fund",
    "category": "Multi asset",
    "plan": "Direct Plan",
-   "nav": 10.7636,
-   "date": "31-Dec-2026",
+   "nav": 10.7405,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3668,8 +5371,8 @@
    "amc": "UTI Mutual Fund",
    "category": "Multi asset",
    "plan": "Direct Plan",
-   "nav": 87.647,
-   "date": "31-Dec-2026",
+   "nav": 87.5799,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3678,8 +5381,8 @@
    "amc": "Union Mutual Fund",
    "category": "Multi asset",
    "plan": "Direct Plan",
-   "nav": 12.45,
-   "date": "31-Dec-2026",
+   "nav": 12.44,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3688,8 +5391,8 @@
    "amc": "WhiteOak Capital Mutual Fund",
    "category": "Multi asset",
    "plan": "Direct Plan",
-   "nav": 16.653,
-   "date": "31-Dec-2026",
+   "nav": 16.674,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3698,8 +5401,8 @@
    "amc": "Abakkus Mutual Fund",
    "category": "Small cap",
    "plan": "Direct Plan",
-   "nav": 12.087,
-   "date": "31-Dec-2026",
+   "nav": 12.088,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3708,8 +5411,8 @@
    "amc": "Aditya Birla Sun Life Mutual Fund",
    "category": "Small cap",
    "plan": "Direct Plan",
-   "nav": 115.6562,
-   "date": "31-Dec-2026",
+   "nav": 115.8618,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3718,8 +5421,8 @@
    "amc": "Axis Mutual Fund",
    "category": "Small cap",
    "plan": "Direct Plan",
-   "nav": 137.74,
-   "date": "31-Dec-2026",
+   "nav": 137.75,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3728,8 +5431,8 @@
    "amc": "Bandhan Mutual Fund",
    "category": "Small cap",
    "plan": "Direct Plan",
-   "nav": 55.213,
-   "date": "31-Dec-2026",
+   "nav": 55.452,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3738,8 +5441,8 @@
    "amc": "Bank of India Mutual Fund",
    "category": "Small cap",
    "plan": "Direct Plan",
-   "nav": 63.53,
-   "date": "31-Dec-2026",
+   "nav": 63.64,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3748,8 +5451,8 @@
    "amc": "Bajaj Finserv Mutual Fund",
    "category": "Small cap",
    "plan": "Direct Plan",
-   "nav": 11.356,
-   "date": "31-Dec-2026",
+   "nav": 11.397,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3758,8 +5461,8 @@
    "amc": "Baroda BNP Paribas Mutual Fund",
    "category": "Small cap",
    "plan": "Direct Plan",
-   "nav": 14.7075,
-   "date": "31-Dec-2026",
+   "nav": 14.7289,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3769,7 +5472,7 @@
    "category": "Small cap",
    "plan": "Direct Plan",
    "nav": 44.24,
-   "date": "31-Dec-2026",
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3778,8 +5481,8 @@
    "amc": "Carnelian Mutual Fund",
    "category": "Small cap",
    "plan": "Direct Plan",
-   "nav": 10.249,
-   "date": "31-Dec-2026",
+   "nav": 10.307,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3788,8 +5491,8 @@
    "amc": "DSP Mutual Fund",
    "category": "Small cap",
    "plan": "Direct Plan",
-   "nav": 252.392,
-   "date": "31-Dec-2026",
+   "nav": 252.763,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3798,8 +5501,8 @@
    "amc": "Edelweiss Mutual Fund",
    "category": "Small cap",
    "plan": "Direct Plan",
-   "nav": 52.541,
-   "date": "31-Dec-2026",
+   "nav": 52.469,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3808,8 +5511,8 @@
    "amc": "Franklin Templeton Mutual Fund",
    "category": "Small cap",
    "plan": "Direct Plan",
-   "nav": 196.0264,
-   "date": "31-Dec-2026",
+   "nav": 196.242,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3818,8 +5521,8 @@
    "amc": "Groww Mutual Fund",
    "category": "Small cap",
    "plan": "Direct Plan",
-   "nav": 12.8209,
-   "date": "31-Dec-2026",
+   "nav": 12.8884,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3828,8 +5531,8 @@
    "amc": "HDFC Mutual Fund",
    "category": "Small cap",
    "plan": "Direct Plan",
-   "nav": 153.924,
-   "date": "31-Dec-2026",
+   "nav": 153.95,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3838,8 +5541,8 @@
    "amc": "HSBC Mutual Fund",
    "category": "Small cap",
    "plan": "Direct Plan",
-   "nav": 103.1938,
-   "date": "31-Dec-2026",
+   "nav": 103.3589,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3848,8 +5551,8 @@
    "amc": "Helios Mutual Fund",
    "category": "Small cap",
    "plan": "Direct Plan",
-   "nav": 12.04,
-   "date": "31-Dec-2026",
+   "nav": 12.05,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3858,8 +5561,8 @@
    "amc": "ICICI Prudential Mutual Fund",
    "category": "Small cap",
    "plan": "Direct Plan",
-   "nav": 99.14,
-   "date": "31-Dec-2026",
+   "nav": 99.25,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3868,8 +5571,8 @@
    "amc": "ITI Mutual Fund",
    "category": "Small cap",
    "plan": "Direct Plan",
-   "nav": 38.9122,
-   "date": "31-Dec-2026",
+   "nav": 38.9698,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3878,8 +5581,8 @@
    "amc": "Invesco Mutual Fund",
    "category": "Small cap",
    "plan": "Direct Plan",
-   "nav": 59.57,
-   "date": "31-Dec-2026",
+   "nav": 59.44,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3888,8 +5591,8 @@
    "amc": "JM Financial Mutual Fund",
    "category": "Small cap",
    "plan": "Direct Plan",
-   "nav": 11.795,
-   "date": "31-Dec-2026",
+   "nav": 11.8083,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3898,8 +5601,8 @@
    "amc": "Kotak Mahindra Mutual Fund",
    "category": "Small cap",
    "plan": "Direct Plan",
-   "nav": 323.259,
-   "date": "31-Dec-2026",
+   "nav": 323.623,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3908,8 +5611,8 @@
    "amc": "LIC Mutual Fund",
    "category": "Small cap",
    "plan": "Direct Plan",
-   "nav": 40.0706,
-   "date": "31-Dec-2026",
+   "nav": 40.2901,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3918,8 +5621,8 @@
    "amc": "Mahindra Manulife Mutual Fund",
    "category": "Small cap",
    "plan": "Direct Plan",
-   "nav": 23.7198,
-   "date": "31-Dec-2026",
+   "nav": 23.7904,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3928,8 +5631,8 @@
    "amc": "Mirae Asset Mutual Fund",
    "category": "Small cap",
    "plan": "Direct Plan",
-   "nav": 12.712,
-   "date": "31-Dec-2026",
+   "nav": 12.721,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3938,8 +5641,8 @@
    "amc": "Motilal Oswal Mutual Fund",
    "category": "Small cap",
    "plan": "Direct Plan",
-   "nav": 17.8056,
-   "date": "31-Dec-2026",
+   "nav": 17.8739,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3948,8 +5651,8 @@
    "amc": "Nippon India Mutual Fund",
    "category": "Small cap",
    "plan": "Direct Plan",
-   "nav": 203.3686,
-   "date": "31-Dec-2026",
+   "nav": 203.4701,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3958,8 +5661,8 @@
    "amc": "PGIM India Mutual Fund",
    "category": "Small cap",
    "plan": "Direct Plan",
-   "nav": 20.72,
-   "date": "31-Dec-2026",
+   "nav": 20.77,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3968,8 +5671,8 @@
    "amc": "Quantum Mutual Fund",
    "category": "Small cap",
    "plan": "Direct Plan",
-   "nav": 13.46,
-   "date": "31-Dec-2026",
+   "nav": 13.58,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3978,8 +5681,8 @@
    "amc": "quant Mutual Fund",
    "category": "Small cap",
    "plan": "Direct Plan",
-   "nav": 307.0244,
-   "date": "31-Dec-2026",
+   "nav": 307.795,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3988,8 +5691,8 @@
    "amc": "SBI Mutual Fund",
    "category": "Small cap",
    "plan": "Direct Plan",
-   "nav": 210.986,
-   "date": "31-Dec-2026",
+   "nav": 210.4296,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -3998,8 +5701,8 @@
    "amc": "Samco Mutual Fund",
    "category": "Small cap",
    "plan": "Direct Plan",
-   "nav": 13.0,
-   "date": "31-Dec-2026",
+   "nav": 12.99,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -4008,8 +5711,8 @@
    "amc": "Sundaram Mutual Fund",
    "category": "Small cap",
    "plan": "Direct Plan",
-   "nav": 317.0094,
-   "date": "31-Dec-2026",
+   "nav": 318.8335,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -4018,8 +5721,8 @@
    "amc": "Trust Mutual Fund",
    "category": "Small cap",
    "plan": "Direct Plan",
-   "nav": 14.57,
-   "date": "31-Dec-2026",
+   "nav": 14.59,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -4028,8 +5731,8 @@
    "amc": "Tata Mutual Fund",
    "category": "Small cap",
    "plan": "Direct Plan",
-   "nav": 41.0105,
-   "date": "31-Dec-2026",
+   "nav": 41.3105,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -4038,8 +5741,8 @@
    "amc": "The Wealth Company Mutual Fund",
    "category": "Small cap",
    "plan": "Direct Plan",
-   "nav": 11.6755,
-   "date": "31-Dec-2026",
+   "nav": 11.7413,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -4048,8 +5751,8 @@
    "amc": "UTI Mutual Fund",
    "category": "Small cap",
    "plan": "Direct Plan",
-   "nav": 29.4099,
-   "date": "31-Dec-2026",
+   "nav": 29.4909,
+   "date": "01-Jan-2027",
    "aum": null
   },
   {
@@ -4059,7 +5762,7 @@
    "category": "Small cap",
    "plan": "Direct Plan",
    "nav": 68.97,
-   "date": "31-Dec-2026",
+   "date": "01-Jan-2027",
    "aum": null
   }
  ]
