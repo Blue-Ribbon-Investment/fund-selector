@@ -215,7 +215,8 @@ async function autoRecord(code, name, phone) {
 
 function buildClientFunds() {
   const MIN_AGE = 4.75;                    // the 5-year model only
-  return META.funds.map(f => {
+  // Index funds stay out: clients are shown active funds, and a bigger pool would change those picks.
+  return META.funds.filter(f => !String(f.category).startsWith("Index: ")).map(f => {
     const rec = AGG.funds[f.code];
     const s = rec && rec["5y"];
     if (!s) return null;

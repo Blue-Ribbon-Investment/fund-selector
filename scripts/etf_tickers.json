@@ -1,0 +1,198 @@
+{
+ "_note": "Exchange codes of index ETFs, by AMFI code, so a broker screenshot showing NIFTYBEES can be recognised. First is today's NSE code (matched by ISIN to nseindia.com's ETF list, 2 January 2027); any after it are older codes. NSE cannot be read from GitHub, so add new ETFs here by hand.",
+ "codes": {
+  "101705": [
+   "SENSEXIETF"
+  ],
+  "108479": [
+   "QNIFTY"
+  ],
+  "112351": [
+   "NIFTY1",
+   "KOTAKNIFTY"
+  ],
+  "113069": [
+   "MONIFTY"
+  ],
+  "115284": [
+   "IVZINNIFTY"
+  ],
+  "115512": [
+   "BSLNIFTY"
+  ],
+  "121366": [
+   "NIFTYIETF",
+   "ICICINIFTY"
+  ],
+  "134013": [
+   "SBINEXT50",
+   "SETFNN50"
+  ],
+  "135106": [
+   "SBINIFTY50",
+   "SETFNIF50"
+  ],
+  "135320": [
+   "NIFTYBETA",
+   "UTINIFTETF"
+  ],
+  "135321": [
+   "SENSEXBETA",
+   "UTISENSETF"
+  ],
+  "135607": [
+   "LICNETFN50"
+  ],
+  "135672": [
+   "LICNETFSEN"
+  ],
+  "135853": [
+   "HDFCNIFTY"
+  ],
+  "135854": [
+   "HDFCSENSEX"
+  ],
+  "139581": [
+   "BSLSENETFG"
+  ],
+  "139839": [
+   "IDFNIFTYET"
+  ],
+  "140084": [
+   "NIFTYBEES"
+  ],
+  "140085": [
+   "JUNIORBEES"
+  ],
+  "141545": [
+   "NIFTYAXIS"
+  ],
+  "141665": [
+   "NEXT50BETA",
+   "UTINEXT50"
+  ],
+  "144587": [
+   "NEXT50IETF",
+   "ICICINXT50"
+  ],
+  "145633": [
+   "NIFTYETF",
+   "MAN50ETF"
+  ],
+  "145801": [
+   "NETF"
+  ],
+  "145881": [
+   "ABSLNN50ET"
+  ],
+  "146271": [
+   "MID150BEES"
+  ],
+  "147906": [
+   "NEXT50",
+   "MANXT50"
+  ],
+  "147921": [
+   "MIDCAPIETF"
+  ],
+  "149392": [
+   "NIFTYADD"
+  ],
+  "149918": [
+   "MIDCAPETF"
+  ],
+  "150477": [
+   "HDFCNEXT50"
+  ],
+  "151374": [
+   "HDFCMID150"
+  ],
+  "151375": [
+   "HDFCSML250"
+  ],
+  "151585": [
+   "SENSEXAXIS"
+  ],
+  "151886": [
+   "SENSEXADD"
+  ],
+  "152050": [
+   "MIDCAPBETA"
+  ],
+  "152097": [
+   "SENSEXETF"
+  ],
+  "152356": [
+   "NIFTYBETF"
+  ],
+  "152546": [
+   "MOSMALL250"
+  ],
+  "152668": [
+   "MID150CASE"
+  ],
+  "153398": [
+   "MID150"
+  ],
+  "153531": [
+   "AONENIFTY"
+  ],
+  "153535": [
+   "MONEXT50"
+  ],
+  "153699": [
+   "GROWWNIFTY"
+  ],
+  "153785": [
+   "GROWWNXT50"
+  ],
+  "153905": [
+   "NIFTYCASE"
+  ],
+  "153923": [
+   "GROWWSC250"
+  ],
+  "153940": [
+   "GROWWMC150"
+  ],
+  "153946": [
+   "SMALL250"
+  ],
+  "153947": [
+   "ESENSEX"
+  ],
+  "153966": [
+   "ENIFTY"
+  ],
+  "154024": [
+   "SMALLADD"
+  ],
+  "154025": [
+   "MIDCAPADD"
+  ],
+  "154087": [
+   "NEXT50ADD"
+  ],
+  "154101": [
+   "NEXT50ETF"
+  ],
+  "154305": [
+   "SBIMID150"
+  ],
+  "154347": [
+   "ENEXT50"
+  ],
+  "154353": [
+   "SBISMLETF"
+  ],
+  "154404": [
+   "SMALLIETF"
+  ],
+  "154537": [
+   "IVZSENSEX"
+  ],
+  "154550": [
+   "NIFTYJBLK"
+  ]
+ }
+}

@@ -40,6 +40,14 @@
     "Multi asset": ["Multi Asset Allocation"],
     "Balanced/Hybrid": ["Balanced Hybrid Fund", "Conservative Hybrid Fund", "Aggressive Hybrid Fund", "Balanced Advantage", "Dynamic Asset Allocation", "Equity Oriented Balanced Fund", "Equity Savings Fund"]
   },
+  "include_indexes": {
+    "Index: Nifty 50": ["Nifty 50", "Nifty"],
+    "Index: Nifty Next 50": ["Nifty Next 50"],
+    "Index: Sensex": ["Sensex"],
+    "Index: Nifty Midcap 150": ["Nifty Midcap 150"],
+    "Index: Nifty Smallcap 250": ["Nifty Smallcap 250"]
+  },
+  "_indexes_note": "Index funds and ETFs, one tab per index. A fund is included only when its name is exactly one of these indexes, so themed and factor versions (bank, IT, equal weight, momentum...) stay out. To add one, e.g. \"Index: Nifty 500\": [\"Nifty 500\"]. Exchange codes such as NIFTYBEES live in etf_tickers.json.",
   "_categories_note": "Keys are the tab names shown on the site. Values are AMFI section fragments from NAVAll.txt. Add/remove a key (or one of its fragments) to add/remove a whole category; the tabs update themselves.",
   "include_codes": [],
   "preferred_plan": "Direct Plan",

@@ -36,6 +36,8 @@ let DIR = { er: "low", vol: "low", beta: "low", tracking: "low",
 const S_KEY = { ir: "info" };
 
 let AGG = null, META = null, NIFTY = [], DEF_W = {}, W = {}, FUNDS = [];
+// Index tabs ("Index: Nifty 50"): funds copying the same index, so near-identical figures.
+const isIndex = cat => String(cat).startsWith("Index: ");
 const state = { years: 5, cat: "All", q: "", sort: { key: "rank", dir: -1 }, chart: null };
 
 /* ---------------- ranking engine (mirrors scripts/scoring.py) ---------------- */
@@ -328,6 +330,7 @@ const COLS = [
 ];
 
 function render() {
+  $("#tabNote").hidden = !isIndex(state.cat);
   const th = $("#th");
   th.innerHTML = COLS.map(c => `<th class="${state.sort.key === c[0] ? "on" : ""}">${c[1]}</th>`).join("");
   [...th.children].forEach((t, i) => t.onclick = () => {
@@ -342,7 +345,7 @@ function render() {
     const a = activePool(f);
     const s = f.s;
     const newB = f.age < 1 ? '<span class="new">NEW</span>' : "";
-    const pct = v => (v == null || !isFinite(v)) ? "—" : (v * 100).toFixed(1) + "%";
+    const pct = v => (v == null || !isFinite(v)) ? "—" : (v * 100).toFixed(isIndex(f.cat) ? 2 : 1) + "%";
     return `<tr class="${a.rank === 1 ? "top1" : ""}" data-c="${f.code}">
       <td class="rank">${a.rank === 1 ? "★" : (a.rank || "—")}</td>
       <td class="name">${f.name}${newB}<small>${f.amc}</small></td>
@@ -354,9 +357,9 @@ function render() {
       <td>${pct(s.cagr)}</td>
       <td>${fmt(s.beta)}</td>
       <td>${fmt(s.treynor)}</td>
-      <td>${s.alpha != null ? (s.alpha >= 0 ? "+" : "") + (s.alpha * 100).toFixed(1) + "%" : "—"}</td>
+      <td>${s.alpha != null ? (s.alpha >= 0 ? "+" : "") + pct(s.alpha) : "—"}</td>
       <td>${fmt(s.tracking)}</td>
-      <td>${s.selnet != null ? (s.selnet >= 0 ? "+" : "") + (s.selnet * 100).toFixed(1) + "%" : "—"}</td>
+      <td>${s.selnet != null ? (s.selnet >= 0 ? "+" : "") + pct(s.selnet) : "—"}</td>
       <td class="score">${a.score != null ? a.score.toFixed(1) : "—"}</td></tr>`;
   }).join("");
   [...$("#tb").children].forEach(tr => tr.onclick = () => openDetail(tr.dataset.c));
@@ -377,7 +380,7 @@ async function openDetail(code) {
   const pts = goodBadPoints(f);
   $("#dGood").innerHTML = `<h4>What's working in its favour</h4><ul>${pts.good.map(x => `<li>${x}</li>`).join("")}</ul>`;
   $("#dBad").innerHTML = `<h4>Watch-outs</h4><ul>${pts.bad.map(x => `<li>${x}</li>`).join("")}</ul>`;
-  const sgn = v => v == null ? "—" : (v >= 0 ? "+" : "") + (v * 100).toFixed(1) + "%";
+  const sgn = v => v == null ? "—" : (v >= 0 ? "+" : "") + (v * 100).toFixed(isIndex(f.cat) ? 2 : 1) + "%";
   $("#dFacts").innerHTML = [
     [f.cat || "—", "Category"],
     [f.age.toFixed(1) + " y of data", "Age"],
@@ -445,14 +448,14 @@ function goodBadPoints(f) {
 
 function drawChart(f, nav, s) {
   if (state.chart) state.chart.destroy();
-  const fund = nav; // full available history (~5y)
+  // Both lines start on the first day both have, and are matched by date (their holidays differ).
+  const level = new Map(NIFTY), start = nav.findIndex(p => level.has(p[0]));
+  const fund = start < 0 ? nav : nav.slice(start); // full available history (~5y)
   const dates = fund.map(p => p[0]);
-  const base = fund[0][1];
+  const base = fund[0][1], nbase = level.get(dates[0]);
   const fdata = fund.map(p => +(p[1] / base * 100).toFixed(2));
-  const i0 = Math.max(0, NIFTY.findIndex(p => p[0] >= dates[0]));
-  const nift = NIFTY.slice(i0, i0 + dates.length).map(p => p[1]);
-  const nbase = nift[0] || NIFTY[0][1];
-  const ndata = nift.map(v => +(v / nbase * 100).toFixed(2));
+  let last = nbase;
+  const ndata = nbase ? dates.map(d => +((last = level.get(d) || last) / nbase * 100).toFixed(2)) : [];
   state.chart = new Chart($("#chart"), {
     type: "line",
     data: { labels: dates, datasets: [

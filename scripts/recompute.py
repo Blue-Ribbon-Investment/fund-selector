@@ -13,7 +13,7 @@ this script precomputes the raw factor numbers it needs:
 Data: data/nav/<code>.json price histories + data/nifty.json benchmark.
 The expense-ratio file is optional (produced by fetch_expense.py; may fail).
 """
-import json, os, sys, math
+import json, os, sys, math, datetime
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -73,6 +73,29 @@ def factors_for_window(seg, index_level, rf):
             "treynor": r4(treynor), "alpha": r4(alpha), "selnet": r4(selnet),
             "tracking": r4(tracking), "info": r4(info), "n": len(fr)}
 
+def same_days(group, index_level, start):
+    """Cut every fund in an index group to exactly the same days. Returns {code: seg}.
+
+    Funds copying one index end up within a few tenths of a percent of each other,
+    so starting a month later, or missing one day, would decide the ranking. Funds
+    that do not cover the whole window (from `start`), have large gaps, or stopped
+    being priced are left out.
+    """
+    market = sorted(d for d in index_level if d >= start)
+    have = {c: {d for d, v in seg if v > 0 and index_level.get(d, 0) > 0} for c, seg in group.items()}
+    have = {c: days for c, days in have.items() if days}
+    if not have or len(market) < 61:
+        return {}
+    newest = datetime.date.fromisoformat(max(max(days) for days in have.values()))
+    fresh = (newest - datetime.timedelta(days=7)).isoformat()
+    full = {c: days for c, days in have.items()
+            if min(days) <= market[3] and max(days) >= fresh
+            and len(days) >= 0.97 * sum(1 for d in market if d <= max(days))}
+    if not full:
+        return {}
+    common = set.intersection(*full.values())
+    return {c: [p for p in group[c] if p[0] in common] for c in full}
+
 def main():
     cfg = json.load(open(os.path.join(HERE, "config.json")))
     funds = json.load(open(os.path.join(ROOT, "data", "funds.json")))
@@ -85,6 +108,20 @@ def main():
     er_path = os.path.join(ROOT, "data", "expense.json")
     expense = json.load(open(er_path)) if os.path.exists(er_path) else {}
 
+    # Index funds: work out each group's shared days first.
+    index_tabs, groups = set(cfg.get("include_indexes", {})), {}
+    for f in funds["funds"]:
+        p = os.path.join(NAV_DIR, f["code"] + ".json")
+        if f["category"] in index_tabs and os.path.exists(p):
+            groups.setdefault(f["category"], {})[f["code"]] = json.load(open(p))["nav"]
+    shared = {}  # (window, code) -> price history on the group's shared days
+    for w in windows:
+        start = f"{int(nifty[-1][0][:4]) - w}-01-01"
+        for group in groups.values():
+            cut = {c: [pt for pt in h if pt[0] >= start] for c, h in group.items()}
+            for c, seg in same_days(cut, index_level, start).items():
+                shared[w, c] = seg
+
     last_dates = []  # latest day each fund shares with the index
     out = {"asOf": None, "rf": rf, "windows": windows, "funds": {}, "missing": []}
     for f in funds["funds"]:
@@ -93,14 +130,16 @@ def main():
             out["missing"].append(f["code"])
             continue
         hist = json.load(open(p))["nav"]
-        shared = [pt[0] for pt in hist[-10:] if pt[0] in index_level]
-        if shared:
-            last_dates.append(shared[-1])
+        recent = [pt[0] for pt in hist[-10:] if pt[0] in index_level]
+        if recent:
+            last_dates.append(recent[-1])
         per = {}
         for w in windows:
             y0 = str(int(nifty[-1][0][:4]) - w)
             seg = [pt for pt in hist if pt[0] >= f"{y0}-01-01"]
-            s = factors_for_window(seg, index_level, rf)
+            if f["category"] in index_tabs:
+                seg = shared.get((w, f["code"]), [])
+            s = factors_for_window(seg, index_level, rf) if seg else None
             if s:
                 per[str(w) + "y"] = s
         per["ageYrs"] = round(len(hist) / 250.0, 2) if hist else 0
@@ -114,7 +153,6 @@ def main():
     # ahead: the job runs while the market is open, before that day's NAVs exist.
     out["asOf"] = max(set(last_dates), key=lambda d: (last_dates.count(d), d))
     json.dump(out, open(os.path.join(ROOT, "data", "agg.json"), "w"), indent=1)
-    import datetime
     json.dump({"ok": True, "lastFetch": out["asOf"], "funds": len(out["funds"]),
                "note": "recomputed " + datetime.datetime.now(datetime.timezone.utc).isoformat()},
               open(os.path.join(ROOT, "data", "status.json"), "w"), indent=1)

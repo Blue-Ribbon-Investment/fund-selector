@@ -42,7 +42,32 @@ def section_match(header, include_categories):
                 return display
     return None
 
+# Words in an index fund's name that are not the index itself.
+PRODUCT_WORDS = (r"exchange traded fund|index fund|\betf\b|\bindex\b|\bfund\b|\bplan\b|junior bees|\bbees\b"
+                 r"|\bnse\b|\bbse\b(?=\s*sensex)|s&p")
+squash = lambda s: re.sub(r"[^a-z0-9]", "", s.lower())
+
+def index_match(name, include_indexes):
+    """The tab for an index fund or ETF, or None.
+
+    Everything from the word Nifty/Sensex onwards, less the product words, must
+    be exactly a listed index. "Nifty 50 Equal Weight" or "Nifty Midcap 150
+    Momentum 50" leave extra words behind, so they are never taken for the
+    plain index."""
+    low = re.sub(r"\(.*?\)", "", name.lower())
+    m = re.search(r"nifty|sensex|\bbse\b", low)
+    if not m or re.search(r"\b(elss|tax|equal|smart)\b", low[:m.start()]):
+        return None
+    rest = squash(re.sub(PRODUCT_WORDS, "", low[m.start():]))
+    for display, names in include_indexes.items():
+        if rest in [squash(n) for n in names]:
+            return display
+    return None
+
 def main():
+    indexes = CFG.get("include_indexes", {})
+    tickers = json.load(open(os.path.join(HERE, "etf_tickers.json")))["codes"]
+    in_index_section = False
     text = get(CFG["nav_source"]).decode("utf-8", "replace")
     current_cat = None
     raw_rows = []
@@ -51,8 +76,9 @@ def main():
         m = re.match(r"Open Ended Schemes\((.+)\)$", line)
         if m:
             current_cat = section_match(m.group(1), CFG["include_categories"])
+            in_index_section = bool(re.search(r"Index Funds|ETF", m.group(1)))
             continue
-        if not line or line == " " or current_cat is None:
+        if not line or line == " " or (current_cat is None and not in_index_section):
             continue
         fields = line.split(";")
         if len(fields) < 8:
@@ -64,15 +90,24 @@ def main():
         # "Direct Growth", ...) and some sections leave plan/option EMPTY. An empty
         # option on a live scheme is not evidence it's a dividend plan — keep it.
         # But an explicitly named non-growth option is dropped.
-        if option and not is_growth(option):
+        is_etf, category = False, current_cat
+        if category is None:
+            category = index_match(name, indexes)
+            if category is None:
+                continue
+            is_etf = bool(re.search(r"\bETF\b|TRADED|BEES", name.upper()))
+        # An ETF has one class whatever its option says; ICICI calls growth "Cumulative".
+        if option and not is_etf and not is_growth(option) and not (in_index_section and "CUMULATIVE" in option.upper()):
             continue
         if "SEGREGATED" in name.upper() or "LIQUIDATED" in name.upper():
             continue
         raw_rows.append({
-            "code": code, "name": name, "amc": "", "category": current_cat,
-            "plan": (plan or ("Unspecified" if not option else "Direct Plan")),
+            "code": code, "name": name, "amc": "", "category": category,
+            "plan": "ETF" if is_etf else (plan or ("Unspecified" if not option else "Direct Plan")),
             "nav": float(nav), "date": date, "aum": None, "_d": norm_date(date),
         })
+        if code in tickers:
+            raw_rows[-1]["tickers"] = tickers[code]
 
     # Recency guard: use the feed's own most recent NAV date as "now", and drop
     # any scheme whose last NAV is older than 45 days (liquidated/discontinued
@@ -97,7 +132,10 @@ def main():
         k = key(row)
         rank = 0 if row["plan"] == pref else (1 if row["plan"] == fb else 2)
         cur = picked.get(k)
-        if cur is None or rank < cur[0]:
+        # Two unlabelled rows of an index fund are its direct and regular plans: the
+        # direct one has the higher NAV, because it charges less.
+        higher = cur and rank == cur[0] and row["category"] in indexes and row["nav"] > cur[1]["nav"]
+        if cur is None or rank < cur[0] or higher:
             picked[k] = (rank, row)
     universe = {row["code"]: row for (rank, row) in picked.values()}
 

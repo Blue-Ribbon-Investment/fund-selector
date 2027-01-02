@@ -21,6 +21,22 @@ TIMEOUT = 15         # seconds; a healthy reply takes about one
 ROUNDS = 4
 MAX_FAILED = 0.05    # above this share, stop: old prices must not be ranked against new ones
 
+def adjust_splits(pts):
+    """Undo unit splits, e.g. an ETF going from 2,784 to 280 overnight (10 new units for 1 old).
+
+    Older prices are divided by the split, so the series is what one unit really earned.
+    No fund here can lose 40% in a day, so a jump that large next to a whole number is a split.
+    """
+    out, factor = [pts[-1]], 1.0
+    for i in range(len(pts) - 2, -1, -1):
+        step = pts[i][1] / pts[i + 1][1] if pts[i][1] > 0 and pts[i + 1][1] > 0 else 1.0
+        size = step if step >= 1 else 1 / step
+        whole = round(size)
+        if size > 1.7 and abs(size / whole - 1) < 0.15:
+            factor *= whole if step >= 1 else 1 / whole
+        out.append([pts[i][0], round(pts[i][1] / factor, 4)])
+    return out[::-1]
+
 def fetch_one(code):
     """Save one fund's history. Returns None, or the error text."""
     try:
@@ -38,6 +54,7 @@ def fetch_one(code):
                 pts.append([iso, round(float(h["nav"]), 4)])
         if not pts:
             raise ValueError("no recent history (fund too new?)")
+        pts = adjust_splits(pts)
         rec = {"code": code, "name": meta.get("scheme_name"),
                "amc": meta.get("fund_house"), "category": meta.get("scheme_category"),
                "nav": pts, "source": "mfapi.in"}
